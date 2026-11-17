@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>林一舟的个人网站</title>
+    <meta name="description" content="计算机专业新生的个人网站：个人介绍、追番与游戏记录、6 个实用小工具，以及这个网站用到的技术栈。" />
+    <meta name="author" content="林一舟" />
+    <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c0f16" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="林一舟的个人网站" />
+    <meta property="og:description" content="记录学习、追番与游戏，顺便放几个自己写的小工具。" />
+    <meta property="og:image" content="/avatar.svg" />
+
+    <script>
+      ;(function () {
+        try {
+          var params = new URLSearchParams(window.location.search)
+          var theme = params.get('theme')
+          if (theme !== 'dark' && theme !== 'light') {
+            theme = localStorage.getItem('theme')
+          }
+          if (theme !== 'dark' && theme !== 'light') {
+            theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+          }
+          document.documentElement.dataset.theme = theme
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>本站需要开启 JavaScript 才能正常浏览。</noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
