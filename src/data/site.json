@@ -3,10 +3,10 @@
     "name": "林一舟的个人网站",
     "launchDate": "2026-11",
     "stack": "Vue 3 · Vue Router · Vite · 原生 CSS",
-    "server": "腾讯云轻量应用服务器（试用中）",
+    "server": "腾讯云轻量应用服务器（1 个月试用）",
     "os": "Ubuntu 24.04 LTS",
     "webServer": "Nginx",
-    "domain": "待备案",
+    "domain": "已购买，待备案",
     "repo": "https://github.com/YoNagasaki/personal-site",
     "license": "MIT"
   },
@@ -22,5 +22,20 @@
       ]
     }
   ],
-  "commits": []
+  "commits": [
+    { "hash": "0737228", "date": "11-17", "message": "chore: 初始化 Vite + Vue 3 项目配置" },
+    { "hash": "cfaa0f0", "date": "11-17", "message": "feat: 应用入口、路由与主题切换" },
+    { "hash": "acbbd42", "date": "11-17", "message": "style: 全局设计变量与响应式样式" },
+    { "hash": "2f22dcf", "date": "11-17", "message": "feat(layout): 页头导航、页脚与深浅色切换" },
+    { "hash": "d233e06", "date": "11-17", "message": "feat(data): 添加个人资料、追番、游戏与技术栈示例数据" },
+    { "hash": "fe1c13d", "date": "11-17", "message": "feat(home): 首页英雄区、数据概览与内容精选" },
+    { "hash": "5028c02", "date": "11-17", "message": "feat(anime): 追番列表、状态筛选与搜索" },
+    { "hash": "e7076ef", "date": "11-17", "message": "feat(games): 游戏记录页与状态筛选" },
+    { "hash": "9cfb119", "date": "11-17", "message": "feat(about): 个人介绍、技能条与学习时间线" },
+    { "hash": "3f9b650", "date": "11-17", "message": "feat(stack): 技术栈展示与学习路线" },
+    { "hash": "c9d3caa", "date": "11-17", "message": "feat(about-site): 站点信息、更新日志与提交记录" },
+    { "hash": "0246386", "date": "11-17", "message": "feat(tools): 工具箱、详情页与 6 个纯前端工具" },
+    { "hash": "e9d0340", "date": "11-17", "message": "feat: 404 页面与本地封面资源" },
+    { "hash": "3723650", "date": "11-17", "message": "chore: 添加封面抓取与压缩脚本" }
+  ]
 }
