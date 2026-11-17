@@ -1,0 +1,150 @@
+{
+  "groups": [
+    {
+      "id": "frontend",
+      "name": "前端",
+      "desc": "决定页面长什么样、怎么响应操作",
+      "items": [
+        {
+          "name": "Vue 3",
+          "level": "核心",
+          "role": "用组件和响应式数据搭出所有页面",
+          "link": "https://cn.vuejs.org/"
+        },
+        {
+          "name": "Vue Router",
+          "level": "核心",
+          "role": "管理 7 个页面和工具详情页的路由",
+          "link": "https://router.vuejs.org/zh/"
+        },
+        {
+          "name": "Vite",
+          "level": "核心",
+          "role": "本地开发服务器与生产构建",
+          "link": "https://cn.vitejs.dev/"
+        },
+        {
+          "name": "HTML / CSS",
+          "level": "在用",
+          "role": "语义化结构、响应式布局和深浅色主题",
+          "link": "https://developer.mozilla.org/zh-CN/docs/Web"
+        }
+      ]
+    },
+    {
+      "id": "toolchain",
+      "name": "工程与工具",
+      "desc": "让开发过程可管理、可回滚",
+      "items": [
+        {
+          "name": "Git",
+          "level": "在用",
+          "role": "按功能拆分提交，记录整个开发过程",
+          "link": "https://git-scm.com/book/zh/v2"
+        },
+        {
+          "name": "GitHub",
+          "level": "在用",
+          "role": "托管代码仓库，提交作业链接",
+          "link": "https://github.com/YoNagasaki"
+        },
+        {
+          "name": "VS Code",
+          "level": "在用",
+          "role": "写代码、调试和终端操作",
+          "link": "https://code.visualstudio.com/"
+        },
+        {
+          "name": "Markdown",
+          "level": "在用",
+          "role": "编写全部项目文档",
+          "link": "https://www.markdownguide.org/"
+        }
+      ]
+    },
+    {
+      "id": "deploy",
+      "name": "部署与运维",
+      "desc": "把本地文件变成公网可访问的网站",
+      "items": [
+        {
+          "name": "Linux / Ubuntu",
+          "level": "在用",
+          "role": "云服务器的操作系统，用命令行完成配置",
+          "link": "https://ubuntu.com/"
+        },
+        {
+          "name": "Nginx",
+          "level": "在用",
+          "role": "托管静态文件、配置 SPA 路由回退",
+          "link": "https://nginx.org/en/docs/"
+        },
+        {
+          "name": "SSH / SCP",
+          "level": "在用",
+          "role": "远程登录服务器、上传构建产物",
+          "link": "https://www.ssh.com/academy/ssh"
+        },
+        {
+          "name": "腾讯云轻量",
+          "level": "在用",
+          "role": "提供公网 IP，让任何人可以访问本站",
+          "link": "https://cloud.tencent.com/product/lighthouse"
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "name": "正在学",
+      "desc": "下一阶段想补上的能力",
+      "items": [
+        {
+          "name": "JavaScript 深入",
+          "level": "在学",
+          "role": "异步、模块化和浏览器 API",
+          "link": "https://zh.javascript.info/"
+        },
+        {
+          "name": "Node.js",
+          "level": "了解",
+          "role": "以后给网站加留言板和小接口",
+          "link": "https://nodejs.org/zh-cn"
+        },
+        {
+          "name": "TypeScript",
+          "level": "了解",
+          "role": "给代码加类型，减少低级错误",
+          "link": "https://www.typescriptlang.org/zh/"
+        },
+        {
+          "name": "数据结构与算法",
+          "level": "在学",
+          "role": "专业基础课，决定能走多远",
+          "link": ""
+        }
+      ]
+    }
+  ],
+  "roadmap": [
+    {
+      "title": "补完 JavaScript 基础",
+      "detail": "把异步、闭包、原型链这些概念真正弄懂",
+      "status": "进行中"
+    },
+    {
+      "title": "给网站加一个后端",
+      "detail": "用 Node.js + SQLite 做留言板和访问统计",
+      "status": "计划中"
+    },
+    {
+      "title": "学会 Docker",
+      "detail": "把网站和依赖打包成镜像，部署更省心",
+      "status": "计划中"
+    },
+    {
+      "title": "持续更新内容",
+      "detail": "每月至少写一篇学习笔记，保持站点活着",
+      "status": "长期"
+    }
+  ]
+}

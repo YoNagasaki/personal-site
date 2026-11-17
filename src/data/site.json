@@ -1,0 +1,26 @@
+{
+  "site": {
+    "name": "林一舟的个人网站",
+    "launchDate": "2026-11",
+    "stack": "Vue 3 · Vue Router · Vite · 原生 CSS",
+    "server": "腾讯云轻量应用服务器（试用中）",
+    "os": "Ubuntu 24.04 LTS",
+    "webServer": "Nginx",
+    "domain": "待备案",
+    "repo": "https://github.com/YoNagasaki/personal-site",
+    "license": "MIT"
+  },
+  "changelog": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-11-17",
+      "items": [
+        "完成首页、关于我、追番、游戏、技术栈、关于本站 6 个内容页",
+        "上线 6 个纯前端小工具：番茄钟、待办、密码、编解码、单位换算、打字测试",
+        "支持深浅色主题、移动端布局与 404 页面",
+        "补充全部 Markdown 文档与部署脚本"
+      ]
+    }
+  ],
+  "commits": []
+}

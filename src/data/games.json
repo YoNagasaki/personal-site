@@ -1,0 +1,98 @@
+[
+  {
+    "id": "hollow-knight",
+    "title": "空洞骑士",
+    "platform": "PC",
+    "hours": 65,
+    "status": "已通关",
+    "rating": 9.4,
+    "tags": ["银河恶魔城", "硬核", "手绘"],
+    "comment": "死了无数次还是想继续。圣巢的地图设计像一个巨大的谜语，走通的一刻特别满足。",
+    "accent": "linear-gradient(135deg,#334155,#0ea5e9)",
+    "cover": "/covers/game-hollow-knight.jpg"
+  },
+  {
+    "id": "stardew",
+    "title": "星露谷物语",
+    "platform": "PC",
+    "hours": 80,
+    "status": "在玩",
+    "rating": 9.0,
+    "tags": ["模拟经营", "种田", "合作"],
+    "comment": "最适合睡前玩，也最容易一抬头天亮了。我的农场至今没有整齐过。",
+    "accent": "linear-gradient(135deg,#65a30d,#facc15)",
+    "cover": "/covers/game-stardew.jpg"
+  },
+  {
+    "id": "elden-ring",
+    "title": "艾尔登法环",
+    "platform": "PC",
+    "hours": 45,
+    "status": "在玩",
+    "rating": 9.2,
+    "tags": ["魂系", "开放世界", "受苦"],
+    "comment": "第一次打赢大树守卫的时候，我在宿舍喊出了声。地图大到让人迷路，但迷路也很好玩。",
+    "accent": "linear-gradient(135deg,#a16207,#78350f)",
+    "cover": "/covers/game-elden-ring.jpg"
+  },
+  {
+    "id": "it-takes-two",
+    "title": "双人成行",
+    "platform": "PC",
+    "hours": 18,
+    "status": "已通关",
+    "rating": 9.1,
+    "tags": ["合作", "解谜", "平台跳跃"],
+    "comment": "和室友两个人一下午打通，笑到肚子疼。每一关都在换玩法，几乎没有重复感。",
+    "accent": "linear-gradient(135deg,#ec4899,#8b5cf6)",
+    "cover": "/covers/game-it-takes-two.jpg"
+  },
+  {
+    "id": "civilization-6",
+    "title": "文明 VI",
+    "platform": "PC",
+    "hours": 200,
+    "status": "搁置",
+    "rating": 8.8,
+    "tags": ["策略", "回合制", "再来一回合"],
+    "comment": "“再来一回合”是这游戏最大的谎言。现在不敢在考试周打开它。",
+    "accent": "linear-gradient(135deg,#0f766e,#0ea5e9)",
+    "cover": "/covers/game-civilization-6.jpg"
+  },
+  {
+    "id": "black-myth-wukong",
+    "title": "黑神话：悟空",
+    "platform": "PC",
+    "hours": 30,
+    "status": "在玩",
+    "rating": 8.9,
+    "tags": ["动作", "西游", "国产"],
+    "comment": "美术和演出是真的顶。打boss前会先去逛一圈，舍不得推进主线。",
+    "accent": "linear-gradient(135deg,#b45309,#dc2626)",
+    "cover": "/covers/game-black-myth-wukong.jpg"
+  },
+  {
+    "id": "sekiro",
+    "title": "只狼：影逝二度",
+    "platform": "PC",
+    "hours": 40,
+    "status": "搁置",
+    "rating": 9.0,
+    "tags": ["动作", "弹刀", "高难度"],
+    "comment": "弹刀的手感独一档。卡在苇名弦一郎两个月，至今没回去。",
+    "accent": "linear-gradient(135deg,#7f1d1d,#0f172a)",
+    "cover": "/covers/game-sekiro.jpg"
+  },
+  {
+    "id": "cyberpunk-2077",
+    "title": "赛博朋克 2077",
+    "platform": "PC",
+    "hours": 55,
+    "status": "已通关",
+    "rating": 8.7,
+    "tags": ["开放世界", "科幻", "剧情"],
+    "comment": "夜之城的夜景值回票价。剧情分支很多，通关后还在想另一个选择会怎样。",
+    "accent": "linear-gradient(135deg,#facc15,#06b6d4)",
+    "cover": "/covers/game-cyberpunk-2077.jpg"
+  }
+]
