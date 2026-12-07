@@ -2,7 +2,7 @@
   "name": "personal-site",
   "private": true,
   "version": "1.0.0",
-  "description": "林一舟的个人网站：个人介绍、追番与游戏记录、实用小工具、技术栈展示",
+  "description": "VVuJ1u的个人网站：个人介绍、追番与游戏记录、实用小工具、技术栈展示",
   "type": "module",
   "scripts": {
     "dev": "vite",

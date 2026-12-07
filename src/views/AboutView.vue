@@ -21,7 +21,7 @@ const facts = [
 
     <section class="wrap about-grid">
       <aside class="profile-card panel">
-        <img class="avatar" src="/avatar.svg" :alt="`${profile.name}的头像`" width="400" height="400" />
+        <img class="avatar" src="/avatar.png" :alt="`${profile.name}的头像`" width="400" height="400" />
         <h2>{{ profile.name }}</h2>
         <p class="mono muted">{{ profile.englishName }}</p>
 

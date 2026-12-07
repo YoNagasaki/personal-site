@@ -1,4 +1,4 @@
-# 林一舟的个人网站
+# VVuJ1u的个人网站
 
 > 把学到的东西，做成看得见的样子。
 
@@ -88,7 +88,7 @@ npm install --registry=https://registry.npmmirror.com
 | `src/data/stack.json` | 技术栈分组、熟练度、用途、学习路线 |
 | `src/data/site.json` | 站点信息、更新日志、提交记录 |
 | `public/covers/` | 替换封面图，保持 JSON 里的文件名一致 |
-| `public/avatar.svg` | 换成自己的头像（建议 1:1 正方形） |
+| `public/avatar.png` | 换成自己的头像（建议 1:1 正方形） |
 | `index.html` | 网页标题、描述、作者 |
 
 ## 部署
@@ -128,7 +128,7 @@ scp -r ./dist/* deploy@<服务器IP>:/var/www/personal-site/
 | v0.3.0 | 工具箱完成 |
 | v1.0.0 | 文档、部署准备与最终验收 |
 
-截至本地开发完成，共 21 次提交（其中 14 次功能开发、7 次文档与部署），完整记录见 [docs/05-Git版本管理记录.md](docs/05-Git版本管理记录.md)。
+截至本地开发完成，共 22 次提交（其中 14 次功能开发、8 次文档与部署），完整记录见 [docs/05-Git版本管理记录.md](docs/05-Git版本管理记录.md)。
 
 ## 说明
 

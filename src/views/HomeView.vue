@@ -37,15 +37,18 @@ const stats = [
           <p class="hero-lead rise" style="--delay: 120ms">{{ profile.intro }}</p>
           <div class="hero-actions rise" style="--delay: 180ms">
             <RouterLink class="btn btn-primary" to="/tools">
-              逛逛工具箱 <span aria-hidden="true">→</span>
+              看看我做的工具 <span aria-hidden="true">→</span>
             </RouterLink>
             <RouterLink class="btn btn-ghost" to="/about">关于我</RouterLink>
           </div>
+          <p class="muted small rise" style="--delay: 230ms">
+            最近更新：工具箱 6 个工具全部可用，支持键盘操作
+          </p>
         </div>
 
         <div class="hero-visual rise" style="--delay: 140ms">
           <div class="avatar-halo" aria-hidden="true"></div>
-          <img class="avatar" src="/avatar.svg" :alt="`${profile.name}的头像`" width="400" height="400" />
+          <img class="avatar" src="/avatar.png" :alt="`${profile.name}的头像`" width="400" height="400" />
           <span class="float-chip chip-1">Vue 3</span>
           <span class="float-chip chip-2">Git</span>
           <span class="float-chip chip-3">Nginx</span>
