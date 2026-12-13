@@ -1,15 +1,203 @@
 [
   {
-    "id": "hollow-knight",
-    "title": "空洞骑士",
-    "platform": "PC",
-    "hours": 65,
+    "id": "steam-582010",
+    "steamAppId": 582010,
+    "title": "Monster Hunter: World",
+    "platform": "Steam · PC",
+    "hours": 1738,
+    "steamPlaytimeMinutes": 104263,
+    "status": "在玩",
+    "rating": 9.3,
+    "tags": [
+      "动作狩猎",
+      "共斗",
+      "装备养成"
+    ],
+    "comment": "一把武器能玩出另一种游戏，和朋友组队讨伐的循环越打越上头。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": true
+  },
+  {
+    "id": "steam-730",
+    "steamAppId": 730,
+    "title": "Counter-Strike 2",
+    "platform": "Steam · PC",
+    "hours": 1103,
+    "steamPlaytimeMinutes": 66163,
     "status": "已通关",
-    "rating": 9.4,
-    "tags": ["银河恶魔城", "硬核", "手绘"],
-    "comment": "死了无数次还是想继续。圣巢的地图设计像一个巨大的谜语，走通的一刻特别满足。",
-    "accent": "linear-gradient(135deg,#334155,#0ea5e9)",
-    "cover": "/covers/game-hollow-knight.jpg"
+    "rating": 9.3,
+    "tags": [
+      "FPS",
+      "竞技",
+      "多人对战"
+    ],
+    "comment": "一局局短对局很容易再来一把，枪法和沟通都得在线。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": true
+  },
+  {
+    "id": "steam-2507950",
+    "steamAppId": 2507950,
+    "title": "Delta Force",
+    "platform": "Steam · PC",
+    "hours": 1085,
+    "steamPlaytimeMinutes": 65092,
+    "status": "在玩",
+    "rating": 9.3,
+    "tags": [
+      "战术射击",
+      "FPS",
+      "小队合作"
+    ],
+    "comment": "战场节奏快，目标切换和小队配合让每局都挺紧张。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": true
+  },
+  {
+    "id": "steam-2622380",
+    "steamAppId": 2622380,
+    "title": "ELDEN RING NIGHTREIGN",
+    "platform": "Steam · PC",
+    "hours": 411,
+    "steamPlaytimeMinutes": 24641,
+    "status": "已通关",
+    "rating": 9.1,
+    "tags": [
+      "魂系",
+      "共斗",
+      "Roguelike"
+    ],
+    "comment": "把魂系压迫感塞进短局共斗里，和队友临场配合很有看头。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": true
+  },
+  {
+    "id": "steam-281990",
+    "steamAppId": 281990,
+    "title": "Stellaris",
+    "platform": "Steam · PC",
+    "hours": 170,
+    "steamPlaytimeMinutes": 10201,
+    "status": "在玩",
+    "rating": 9,
+    "tags": [
+      "策略",
+      "太空",
+      "4X"
+    ],
+    "comment": "从一颗星球滚成银河帝国，最危险的敌人通常是“再开一局”。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1361210",
+    "steamAppId": 1361210,
+    "title": "Warhammer 40,000: Darktide",
+    "platform": "Steam · PC",
+    "hours": 152,
+    "steamPlaytimeMinutes": 9111,
+    "status": "在玩",
+    "rating": 9,
+    "tags": [
+      "合作射击",
+      "动作",
+      "战锤"
+    ],
+    "comment": "近战与枪战切换很爽，四人守住阵线时特别有战锤味。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1203220",
+    "steamAppId": 1203220,
+    "title": "NARAKA: BLADEPOINT",
+    "platform": "Steam · PC",
+    "hours": 147,
+    "steamPlaytimeMinutes": 8794,
+    "status": "在玩",
+    "rating": 9,
+    "tags": [
+      "大逃杀",
+      "武侠",
+      "动作"
+    ],
+    "comment": "飞索接近、振刀反打的节奏很爽，胜负全在一瞬间。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-553850",
+    "steamAppId": 553850,
+    "title": "HELLDIVERS™ 2",
+    "platform": "Steam · PC",
+    "hours": 132,
+    "steamPlaytimeMinutes": 7934,
+    "status": "在玩",
+    "rating": 8.9,
+    "tags": [
+      "PvE",
+      "射击",
+      "合作"
+    ],
+    "comment": "误伤队友和爆炸一起飞，混乱的合作任务反而最欢乐。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-602960",
+    "steamAppId": 602960,
+    "title": "Barotrauma",
+    "platform": "Steam · PC",
+    "hours": 91,
+    "steamPlaytimeMinutes": 5473,
+    "status": "在玩",
+    "rating": 8.9,
+    "tags": [
+      "合作",
+      "生存",
+      "恐怖"
+    ],
+    "comment": "驾驶潜艇时每个人都忙成一团，事故总比计划先到。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-105600",
+    "steamAppId": 105600,
+    "title": "Terraria",
+    "platform": "Steam · PC",
+    "hours": 90,
+    "steamPlaytimeMinutes": 5383,
+    "status": "在玩",
+    "rating": 8.9,
+    "tags": [
+      "沙盒",
+      "生存",
+      "冒险"
+    ],
+    "comment": "挖矿、造家、打Boss一环接一环，像是永远有下一件事要做。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
   },
   {
     "id": "stardew",
@@ -17,11 +205,189 @@
     "platform": "PC",
     "hours": 80,
     "status": "在玩",
-    "rating": 9.0,
-    "tags": ["模拟经营", "种田", "合作"],
+    "rating": 9,
+    "tags": [
+      "模拟经营",
+      "种田",
+      "合作"
+    ],
     "comment": "最适合睡前玩，也最容易一抬头天亮了。我的农场至今没有整齐过。",
     "accent": "linear-gradient(135deg,#65a30d,#facc15)",
-    "cover": "/covers/game-stardew.jpg"
+    "cover": "/covers/game-stardew.jpg",
+    "steamAppId": 413150
+  },
+  {
+    "id": "steam-739630",
+    "steamAppId": 739630,
+    "title": "Phasmophobia",
+    "platform": "Steam · PC",
+    "hours": 74,
+    "steamPlaytimeMinutes": 4421,
+    "status": "在玩",
+    "rating": 8.9,
+    "tags": [
+      "合作",
+      "恐怖",
+      "调查"
+    ],
+    "comment": "开麦调查的沉浸感拉满，最可怕的往往是队友突然不说话。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-552500",
+    "steamAppId": 552500,
+    "title": "Warhammer: Vermintide 2",
+    "platform": "Steam · PC",
+    "hours": 72,
+    "steamPlaytimeMinutes": 4310,
+    "status": "在玩",
+    "rating": 8.9,
+    "tags": [
+      "合作",
+      "动作",
+      "清怪"
+    ],
+    "comment": "四人清潮的打击感扎实，队伍站位一乱马上就会出事。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "cyberpunk-2077",
+    "title": "赛博朋克 2077",
+    "platform": "PC",
+    "hours": 66,
+    "status": "已通关",
+    "rating": 8.7,
+    "tags": [
+      "开放世界",
+      "科幻",
+      "剧情"
+    ],
+    "comment": "夜之城的夜景值回票价。剧情分支很多，通关后还在想另一个选择会怎样。",
+    "accent": "linear-gradient(135deg,#facc15,#06b6d4)",
+    "cover": "/covers/game-cyberpunk-2077.jpg",
+    "steamAppId": 1091500,
+    "steamPlaytimeMinutes": 3963
+  },
+  {
+    "id": "hollow-knight",
+    "title": "空洞骑士",
+    "platform": "PC",
+    "hours": 65,
+    "status": "已通关",
+    "rating": 9.4,
+    "tags": [
+      "银河恶魔城",
+      "硬核",
+      "手绘"
+    ],
+    "comment": "死了无数次还是想继续。圣巢的地图设计像一个巨大的谜语，走通的一刻特别满足。",
+    "accent": "linear-gradient(135deg,#334155,#0ea5e9)",
+    "cover": "/covers/game-hollow-knight.jpg",
+    "steamAppId": 367520
+  },
+  {
+    "id": "steam-1238840",
+    "steamAppId": 1238840,
+    "title": "Battlefield™ 1",
+    "platform": "Steam · PC",
+    "hours": 55,
+    "steamPlaytimeMinutes": 3312,
+    "status": "在玩",
+    "rating": 8.8,
+    "tags": [
+      "FPS",
+      "战争",
+      "多人对战"
+    ],
+    "comment": "战场氛围和冲锋演出很有代入感，混战场面至今很震撼。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238840/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1281930",
+    "steamAppId": 1281930,
+    "title": "tModLoader",
+    "platform": "Steam · PC",
+    "hours": 55,
+    "steamPlaytimeMinutes": 3300,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "沙盒",
+      "模组",
+      "工具"
+    ],
+    "comment": "给泰拉瑞亚装上各种玩法模组，熟悉的世界也能重新开荒。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1281930/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1966720",
+    "steamAppId": 1966720,
+    "title": "Lethal Company",
+    "platform": "Steam · PC",
+    "hours": 53,
+    "steamPlaytimeMinutes": 3168,
+    "status": "在玩",
+    "rating": 8.8,
+    "tags": [
+      "合作",
+      "恐怖",
+      "生存"
+    ],
+    "comment": "拿着战利品往回跑的每一步都紧张，团队语音贡献了大半笑点。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "sekiro",
+    "title": "只狼：影逝二度",
+    "platform": "PC",
+    "hours": 48,
+    "status": "搁置",
+    "rating": 9,
+    "tags": [
+      "动作",
+      "弹刀",
+      "高难度"
+    ],
+    "comment": "弹刀的手感独一档。卡在苇名弦一郎两个月，至今没回去。",
+    "accent": "linear-gradient(135deg,#7f1d1d,#0f172a)",
+    "cover": "/covers/game-sekiro.jpg",
+    "steamAppId": 814380,
+    "steamPlaytimeMinutes": 2885
+  },
+  {
+    "id": "steam-552990",
+    "steamAppId": 552990,
+    "title": "World of Warships",
+    "platform": "Steam · PC",
+    "hours": 45,
+    "steamPlaytimeMinutes": 2703,
+    "status": "在玩",
+    "rating": 8.8,
+    "tags": [
+      "海战",
+      "策略",
+      "多人对战"
+    ],
+    "comment": "海战节奏不急不躁，判断走位和开火时机比冲得快更重要。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
   },
   {
     "id": "elden-ring",
@@ -30,34 +396,115 @@
     "hours": 45,
     "status": "在玩",
     "rating": 9.2,
-    "tags": ["魂系", "开放世界", "受苦"],
+    "tags": [
+      "魂系",
+      "开放世界",
+      "受苦"
+    ],
     "comment": "第一次打赢大树守卫的时候，我在宿舍喊出了声。地图大到让人迷路，但迷路也很好玩。",
     "accent": "linear-gradient(135deg,#a16207,#78350f)",
-    "cover": "/covers/game-elden-ring.jpg"
+    "cover": "/covers/game-elden-ring.jpg",
+    "steamAppId": 1245620
   },
   {
-    "id": "it-takes-two",
-    "title": "双人成行",
-    "platform": "PC",
-    "hours": 18,
-    "status": "已通关",
-    "rating": 9.1,
-    "tags": ["合作", "解谜", "平台跳跃"],
-    "comment": "和室友两个人一下午打通，笑到肚子疼。每一关都在换玩法，几乎没有重复感。",
-    "accent": "linear-gradient(135deg,#ec4899,#8b5cf6)",
-    "cover": "/covers/game-it-takes-two.jpg"
+    "id": "steam-1325860",
+    "steamAppId": 1325860,
+    "title": "VTube Studio",
+    "platform": "Steam · PC",
+    "hours": 42,
+    "steamPlaytimeMinutes": 2505,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "创作工具",
+      "VTuber",
+      "直播"
+    ],
+    "comment": "模型追踪调顺之后很有成就感，是开播前必备的小工具。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325860/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
   },
   {
-    "id": "civilization-6",
-    "title": "文明 VI",
-    "platform": "PC",
-    "hours": 200,
-    "status": "搁置",
+    "id": "steam-3489700",
+    "steamAppId": 3489700,
+    "title": "Stellar Blade™",
+    "platform": "Steam · PC",
+    "hours": 39,
+    "steamPlaytimeMinutes": 2339,
+    "status": "在玩",
     "rating": 8.8,
-    "tags": ["策略", "回合制", "再来一回合"],
-    "comment": "“再来一回合”是这游戏最大的谎言。现在不敢在考试周打开它。",
-    "accent": "linear-gradient(135deg,#0f766e,#0ea5e9)",
-    "cover": "/covers/game-civilization-6.jpg"
+    "tags": [
+      "动作",
+      "科幻",
+      "角色扮演"
+    ],
+    "comment": "动作演出很亮眼，连招与闪避节奏让战斗保持着爽快感。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-4348910",
+    "steamAppId": 4348910,
+    "title": "Probably Stolen",
+    "platform": "Steam · PC",
+    "hours": 39,
+    "steamPlaytimeMinutes": 2336,
+    "status": "在玩",
+    "rating": 8.8,
+    "tags": [
+      "模拟经营",
+      "赛博朋克",
+      "交易"
+    ],
+    "comment": "在霓虹街区经营小店、盘货谈价，慢慢把生意做起来还挺上头。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-815370",
+    "steamAppId": 815370,
+    "title": "Green Hell",
+    "platform": "Steam · PC",
+    "hours": 32,
+    "steamPlaytimeMinutes": 1897,
+    "status": "在玩",
+    "rating": 8.7,
+    "tags": [
+      "生存",
+      "探索",
+      "制作"
+    ],
+    "comment": "从搭营地到找食物都得自己规划，丛林探索处处有生存压力。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-431960",
+    "steamAppId": 431960,
+    "title": "Wallpaper Engine",
+    "platform": "Steam · PC",
+    "hours": 31,
+    "steamPlaytimeMinutes": 1857,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "桌面美化",
+      "创意工坊",
+      "工具"
+    ],
+    "comment": "不是传统游戏，更像一座动态壁纸库，折腾桌面也能花掉不少时间。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
   },
   {
     "id": "black-myth-wukong",
@@ -66,33 +513,2149 @@
     "hours": 30,
     "status": "在玩",
     "rating": 8.9,
-    "tags": ["动作", "西游", "国产"],
+    "tags": [
+      "动作",
+      "西游",
+      "国产"
+    ],
     "comment": "美术和演出是真的顶。打boss前会先去逛一圈，舍不得推进主线。",
     "accent": "linear-gradient(135deg,#b45309,#dc2626)",
-    "cover": "/covers/game-black-myth-wukong.jpg"
+    "cover": "/covers/game-black-myth-wukong.jpg",
+    "steamAppId": 2358720
   },
   {
-    "id": "sekiro",
-    "title": "只狼：影逝二度",
+    "id": "civilization-6",
+    "title": "文明 VI",
     "platform": "PC",
-    "hours": 40,
+    "hours": 30,
     "status": "搁置",
-    "rating": 9.0,
-    "tags": ["动作", "弹刀", "高难度"],
-    "comment": "弹刀的手感独一档。卡在苇名弦一郎两个月，至今没回去。",
-    "accent": "linear-gradient(135deg,#7f1d1d,#0f172a)",
-    "cover": "/covers/game-sekiro.jpg"
+    "rating": 8.8,
+    "tags": [
+      "策略",
+      "回合制",
+      "再来一回合"
+    ],
+    "comment": "“再来一回合”是这游戏最大的谎言。现在不敢在考试周打开它。",
+    "accent": "linear-gradient(135deg,#0f766e,#0ea5e9)",
+    "cover": "/covers/game-civilization-6.jpg",
+    "steamAppId": 289070,
+    "steamPlaytimeMinutes": 1784
   },
   {
-    "id": "cyberpunk-2077",
-    "title": "赛博朋克 2077",
-    "platform": "PC",
-    "hours": 55,
-    "status": "已通关",
+    "id": "steam-1943950",
+    "steamAppId": 1943950,
+    "title": "Escape the Backrooms",
+    "platform": "Steam · PC",
+    "hours": 29,
+    "steamPlaytimeMinutes": 1737,
+    "status": "在玩",
     "rating": 8.7,
-    "tags": ["开放世界", "科幻", "剧情"],
-    "comment": "夜之城的夜景值回票价。剧情分支很多，通关后还在想另一个选择会怎样。",
-    "accent": "linear-gradient(135deg,#facc15,#06b6d4)",
-    "cover": "/covers/game-cyberpunk-2077.jpg"
+    "tags": [
+      "合作",
+      "恐怖",
+      "探索"
+    ],
+    "comment": "狭窄空间与合作分工制造紧张感，走错路时比怪物更让人慌。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2246340",
+    "steamAppId": 2246340,
+    "title": "Monster Hunter Wilds",
+    "platform": "Steam · PC",
+    "hours": 28,
+    "steamPlaytimeMinutes": 1700,
+    "status": "在玩",
+    "rating": 8.7,
+    "tags": [
+      "动作狩猎",
+      "开放世界",
+      "共斗"
+    ],
+    "comment": "生态互动和狩猎流程更有临场感，装备养成仍然是熟悉的动力。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1517290",
+    "steamAppId": 1517290,
+    "title": "Battlefield™ 2042",
+    "platform": "Steam · PC",
+    "hours": 20,
+    "steamPlaytimeMinutes": 1181,
+    "status": "在玩",
+    "rating": 8.7,
+    "tags": [
+      "FPS",
+      "战争",
+      "多人对战"
+    ],
+    "comment": "大规模战场混战节奏很快，载具和兵种切换让局势变化不停。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-548430",
+    "steamAppId": 548430,
+    "title": "Deep Rock Galactic",
+    "platform": "Steam · PC",
+    "hours": 19,
+    "steamPlaytimeMinutes": 1164,
+    "status": "在玩",
+    "rating": 8.7,
+    "tags": [
+      "合作",
+      "FPS",
+      "采矿"
+    ],
+    "comment": "挖矿、清怪、撤离四人一条心，矮人矿工的团队默契很上头。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1238810",
+    "steamAppId": 1238810,
+    "title": "Battlefield™ V",
+    "platform": "Steam · PC",
+    "hours": 19,
+    "steamPlaytimeMinutes": 1130,
+    "status": "在玩",
+    "rating": 8.7,
+    "tags": [
+      "FPS",
+      "战争",
+      "多人对战"
+    ],
+    "comment": "战场细节和小队推进很有质感，经典大战场氛围依然在线。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-568220",
+    "steamAppId": 568220,
+    "title": "Lobotomy Corporation",
+    "platform": "Steam · PC",
+    "hours": 19,
+    "steamPlaytimeMinutes": 1123,
+    "status": "在玩",
+    "rating": 8.7,
+    "tags": [
+      "模拟经营",
+      "策略",
+      "心理恐怖"
+    ],
+    "comment": "收容管理逐渐变成高压观察，熟悉的日常总在某个异常后失控。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568220/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "it-takes-two",
+    "title": "双人成行",
+    "platform": "PC",
+    "hours": 18,
+    "status": "已通关",
+    "rating": 9.1,
+    "tags": [
+      "合作",
+      "解谜",
+      "平台跳跃"
+    ],
+    "comment": "和室友两个人一下午打通，笑到肚子疼。每一关都在换玩法，几乎没有重复感。",
+    "accent": "linear-gradient(135deg,#ec4899,#8b5cf6)",
+    "cover": "/covers/game-it-takes-two.jpg",
+    "steamAppId": 1426210
+  },
+  {
+    "id": "steam-1237970",
+    "steamAppId": 1237970,
+    "title": "Titanfall® 2",
+    "platform": "Steam · PC",
+    "hours": 18,
+    "steamPlaytimeMinutes": 1076,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "FPS",
+      "科幻",
+      "单人剧情"
+    ],
+    "comment": "跑酷与机甲战斗衔接流畅，单人战役短小却记忆点十足。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2807960",
+    "steamAppId": 2807960,
+    "title": "Battlefield™ 6",
+    "platform": "Steam · PC",
+    "hours": 17,
+    "steamPlaytimeMinutes": 999,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "FPS",
+      "战争",
+      "多人对战"
+    ],
+    "comment": "破坏场景与小队交火把战局搅得很热闹，适合来几局快节奏对抗。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1568590",
+    "steamAppId": 1568590,
+    "title": "Goose Goose Duck",
+    "platform": "Steam · PC",
+    "hours": 16,
+    "steamPlaytimeMinutes": 959,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "派对游戏",
+      "社交推理",
+      "多人"
+    ],
+    "comment": "边找线索边互相怀疑，开黑时每句话都可能变成证据。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568590/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1669980",
+    "steamAppId": 1669980,
+    "title": "Volcano Princess",
+    "platform": "Steam · PC",
+    "hours": 15,
+    "steamPlaytimeMinutes": 925,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "养成",
+      "剧情",
+      "模拟经营"
+    ],
+    "comment": "陪女儿成长的每个选择都牵着后续，养成过程温柔又让人牵挂。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669980/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1222140",
+    "steamAppId": 1222140,
+    "title": "Detroit: Become Human",
+    "platform": "Steam · PC",
+    "hours": 14,
+    "steamPlaytimeMinutes": 832,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "互动电影",
+      "剧情",
+      "科幻"
+    ],
+    "comment": "一连串选择推动多线故事，关键时刻很难不纠结。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-594650",
+    "steamAppId": 594650,
+    "title": "Hunt: Showdown 1896",
+    "platform": "Steam · PC",
+    "hours": 14,
+    "steamPlaytimeMinutes": 828,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "撤离射击",
+      "PvPvE",
+      "恐怖"
+    ],
+    "comment": "搜线索、猎目标、撤离三步都带压力，枪声一响局势立刻反转。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-438100",
+    "steamAppId": 438100,
+    "title": "VRChat",
+    "platform": "Steam · PC",
+    "hours": 13,
+    "steamPlaytimeMinutes": 808,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "社交",
+      "VR",
+      "玩家创作"
+    ],
+    "comment": "世界和角色都由玩家创造，最精彩的内容常常来自偶遇。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-271590",
+    "steamAppId": 271590,
+    "title": "Grand Theft Auto V Legacy",
+    "platform": "Steam · PC",
+    "hours": 13,
+    "steamPlaytimeMinutes": 759,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "开放世界",
+      "动作",
+      "犯罪"
+    ],
+    "comment": "自由探索和任务叙事交错，开车兜风也能变成一整晚的安排。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1446780",
+    "steamAppId": 1446780,
+    "title": "MONSTER HUNTER RISE",
+    "platform": "Steam · PC",
+    "hours": 10,
+    "steamPlaytimeMinutes": 625,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "动作狩猎",
+      "共斗",
+      "动作"
+    ],
+    "comment": "动作节奏更轻快，翔虫位移让狩猎和赶路都灵活不少。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-728880",
+    "steamAppId": 728880,
+    "title": "Overcooked! 2",
+    "platform": "Steam · PC",
+    "hours": 10,
+    "steamPlaytimeMinutes": 603,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "合作",
+      "派对",
+      "烹饪"
+    ],
+    "comment": "厨房混乱全靠沟通救场，朋友越熟悉，失误越能变成笑点。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1329410",
+    "steamAppId": 1329410,
+    "title": "雀魂麻将(MahjongSoul)",
+    "platform": "Steam · PC",
+    "hours": 10,
+    "steamPlaytimeMinutes": 592,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "麻将",
+      "竞技",
+      "策略"
+    ],
+    "comment": "牌局一局接一局，立直与读牌之间总有新的心理战。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-550",
+    "steamAppId": 550,
+    "title": "Left 4 Dead 2",
+    "platform": "Steam · PC",
+    "hours": 10,
+    "steamPlaytimeMinutes": 580,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "合作",
+      "FPS",
+      "僵尸"
+    ],
+    "comment": "四人合作闯尸潮依旧耐玩，熟悉的关卡也能被特殊感染者搅乱。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-578080",
+    "steamAppId": 578080,
+    "title": "PUBG: BATTLEGROUNDS",
+    "platform": "Steam · PC",
+    "hours": 10,
+    "steamPlaytimeMinutes": 577,
+    "status": "在玩",
+    "rating": 8.6,
+    "tags": [
+      "大逃杀",
+      "FPS",
+      "多人对战"
+    ],
+    "comment": "搜装备、卡位置、进决赛圈的节奏很紧，活到最后总有成就感。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3065170",
+    "steamAppId": 3065170,
+    "title": "Monster Hunter Wilds: Ascendance Beta test",
+    "platform": "Steam · PC",
+    "hours": 9,
+    "steamPlaytimeMinutes": 568,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "动作狩猎",
+      "试玩版",
+      "共斗"
+    ],
+    "comment": "试玩版先尝鲜新生态和狩猎手感，正式开荒还得等完整内容。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2421410",
+    "steamAppId": 2421410,
+    "title": "Cyber Manhunt 2: New World - The Hacking Simulator",
+    "platform": "Steam · PC",
+    "hours": 9,
+    "steamPlaytimeMinutes": 562,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "解谜",
+      "黑客",
+      "剧情"
+    ],
+    "comment": "从零碎线索拼出网络真相，调查过程很适合边玩边推理。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421410/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1584090",
+    "steamAppId": 1584090,
+    "title": "Touhou Mystia's Izakaya",
+    "platform": "Steam · PC",
+    "hours": 9,
+    "steamPlaytimeMinutes": 533,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "模拟经营",
+      "料理",
+      "东方"
+    ],
+    "comment": "经营夜雀食堂的节奏轻松，菜单和客人小故事都很有味道。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584090/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1687950",
+    "steamAppId": 1687950,
+    "title": "Persona 5 Royal",
+    "platform": "Steam · PC",
+    "hours": 9,
+    "steamPlaytimeMinutes": 517,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "JRPG",
+      "回合制",
+      "剧情"
+    ],
+    "comment": "回合制战斗风格十足，日常与迷宫交替推进很有代入感。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1216710",
+    "steamAppId": 1216710,
+    "title": "Cyber Manhunt",
+    "platform": "Steam · PC",
+    "hours": 9,
+    "steamPlaytimeMinutes": 516,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "解谜",
+      "黑客",
+      "悬疑"
+    ],
+    "comment": "通过蛛丝马迹还原网络背后的秘密，题材让解谜过程更有真实感。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1216710/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-527230",
+    "steamAppId": 527230,
+    "title": "For The King",
+    "platform": "Steam · PC",
+    "hours": 8,
+    "steamPlaytimeMinutes": 486,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "Roguelike",
+      "回合制",
+      "合作"
+    ],
+    "comment": "掷骰与路线规划决定冒险走向，组队时每一步都要商量。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/527230/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3419430",
+    "steamAppId": 3419430,
+    "title": "Bongo Cat",
+    "platform": "Steam · PC",
+    "hours": 8,
+    "steamPlaytimeMinutes": 461,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "休闲",
+      "放置",
+      "桌面"
+    ],
+    "comment": "轻轻敲几下键盘就有小猫互动，摸鱼时很治愈。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-477160",
+    "steamAppId": 477160,
+    "title": "Human Fall Flat",
+    "platform": "Steam · PC",
+    "hours": 8,
+    "steamPlaytimeMinutes": 457,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "合作",
+      "物理解谜",
+      "派对"
+    ],
+    "comment": "物理操作总会带来意外，和朋友一起玩时摔跤比解谜还欢乐。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-774171",
+    "steamAppId": 774171,
+    "title": "Muse Dash",
+    "platform": "Steam · PC",
+    "hours": 8,
+    "steamPlaytimeMinutes": 450,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "音游",
+      "音乐",
+      "二次元"
+    ],
+    "comment": "跟着节拍一路冲关，曲目、角色和演出都很有活力。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774171/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2399220",
+    "steamAppId": 2399220,
+    "title": "NUKITASHI",
+    "platform": "Steam · PC",
+    "hours": 7,
+    "steamPlaytimeMinutes": 430,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "视觉小说",
+      "悬疑",
+      "剧情"
+    ],
+    "comment": "夸张设定下埋着不少悬念，剧情推进很适合继续挖人物关系。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399220/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-386940",
+    "steamAppId": 386940,
+    "title": "Ultimate Chicken Horse",
+    "platform": "Steam · PC",
+    "hours": 5,
+    "steamPlaytimeMinutes": 322,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "派对",
+      "平台跳跃",
+      "对抗"
+    ],
+    "comment": "自己放陷阱再亲手闯关，互相使绊子的派对效果很好。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386940/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1376200",
+    "steamAppId": 1376200,
+    "title": "KARMA: The Dark World",
+    "platform": "Steam · PC",
+    "hours": 5,
+    "steamPlaytimeMinutes": 322,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "心理恐怖",
+      "剧情",
+      "冒险"
+    ],
+    "comment": "压抑的影像和心理惊悚氛围很突出，探索过程总让人不安。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376200/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1238820",
+    "steamAppId": 1238820,
+    "title": "Battlefield 3™ ",
+    "platform": "Steam · PC",
+    "hours": 5,
+    "steamPlaytimeMinutes": 320,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "FPS",
+      "战争",
+      "单人剧情"
+    ],
+    "comment": "经典战役节奏紧凑，几场大型演出现在看依然很有冲击力。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238820/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2190290",
+    "steamAppId": 2190290,
+    "title": "To Be or Not to Be",
+    "platform": "Steam · PC",
+    "hours": 5,
+    "steamPlaytimeMinutes": 318,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "互动小说",
+      "喜剧",
+      "剧情"
+    ],
+    "comment": "用轻松方式把经典故事做成分支选择，短平快又有趣。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190290/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-648800",
+    "steamAppId": 648800,
+    "title": "Raft",
+    "platform": "Steam · PC",
+    "hours": 5,
+    "steamPlaytimeMinutes": 299,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "生存",
+      "制作",
+      "合作"
+    ],
+    "comment": "从一块木筏慢慢扩建成基地，漂流探索很适合和朋友一起玩。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2138710",
+    "steamAppId": 2138710,
+    "title": "Sifu",
+    "platform": "Steam · PC",
+    "hours": 5,
+    "steamPlaytimeMinutes": 298,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "动作",
+      "功夫",
+      "高难度"
+    ],
+    "comment": "每场战斗都在考验出招和站位，掌握节奏后反击特别畅快。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-427410",
+    "steamAppId": 427410,
+    "title": "Abiotic Factor",
+    "platform": "Steam · PC",
+    "hours": 5,
+    "steamPlaytimeMinutes": 275,
+    "status": "在玩",
+    "rating": 8.5,
+    "tags": [
+      "生存",
+      "科幻",
+      "合作"
+    ],
+    "comment": "科研设施里的合作求生很有新鲜感，探索和制作把队伍牢牢拴在一起。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3081410",
+    "steamAppId": 3081410,
+    "title": "Battlefield™ 6 Open Beta",
+    "platform": "Steam · PC",
+    "hours": 4,
+    "steamPlaytimeMinutes": 265,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "FPS",
+      "试玩版",
+      "战争"
+    ],
+    "comment": "抢先体验新一代战场节奏，场景破坏让交火现场更有变化。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3081410/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-787480",
+    "steamAppId": 787480,
+    "title": "Phoenix Wright: Ace Attorney Trilogy",
+    "platform": "Steam · PC",
+    "hours": 4,
+    "steamPlaytimeMinutes": 258,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "推理",
+      "视觉小说",
+      "剧情"
+    ],
+    "comment": "法庭攻防和证据推理节奏鲜明，反转时刻很有戏剧张力。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3527290",
+    "steamAppId": 3527290,
+    "title": "PEAK",
+    "platform": "Steam · PC",
+    "hours": 4,
+    "steamPlaytimeMinutes": 255,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "合作",
+      "攀爬",
+      "生存"
+    ],
+    "comment": "和队友一起攀登时处处要互相照应，失足瞬间很刺激。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-206440",
+    "steamAppId": 206440,
+    "title": "To the Moon",
+    "platform": "Steam · PC",
+    "hours": 4,
+    "steamPlaytimeMinutes": 246,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "剧情",
+      "冒险",
+      "催泪"
+    ],
+    "comment": "用倒叙慢慢揭开一段人生，情绪比玩法更让人记住。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206440/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-5573140",
+    "steamAppId": 5573140,
+    "title": "INARI: The Seven Daughters Playtest",
+    "platform": "Steam · PC",
+    "hours": 4,
+    "steamPlaytimeMinutes": 223,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "动作",
+      "试玩版",
+      "潜行"
+    ],
+    "comment": "试玩版已经能感受到高速闪避与潜行的方向，后续内容值得继续关注。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573140/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3241660",
+    "steamAppId": 3241660,
+    "title": "R.E.P.O.",
+    "platform": "Steam · PC",
+    "hours": 4,
+    "steamPlaytimeMinutes": 221,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "合作",
+      "恐怖",
+      "物理模拟"
+    ],
+    "comment": "搬运战利品时状况不断，队友失误和怪物追击总能把场面搅乱。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-4150720",
+    "steamAppId": 4150720,
+    "title": "Drunken Goddess Reflux",
+    "platform": "Steam · PC",
+    "hours": 4,
+    "steamPlaytimeMinutes": 221,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "派对",
+      "心理恐怖",
+      "Roguelite"
+    ],
+    "comment": "把酒桌轮盘变成一场规则不断失控的生存游戏，气氛荒诞又紧张。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1451940",
+    "steamAppId": 1451940,
+    "title": "NEEDY STREAMER OVERLOAD",
+    "platform": "Steam · PC",
+    "hours": 3,
+    "steamPlaytimeMinutes": 200,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "模拟经营",
+      "剧情",
+      "心理恐怖"
+    ],
+    "comment": "直播养成看似轻松，情绪管理与网络文化讽刺让剧情逐渐走偏。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451940/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1288310",
+    "steamAppId": 1288310,
+    "title": "Firework",
+    "platform": "Steam · PC",
+    "hours": 3,
+    "steamPlaytimeMinutes": 197,
+    "status": "已通关",
+    "rating": 8.4,
+    "tags": [
+      "中式恐怖",
+      "解谜",
+      "剧情"
+    ],
+    "comment": "民俗氛围浓厚，层层推进的真相让人忍不住想继续查下去。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1288310/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1661630",
+    "steamAppId": 1661630,
+    "title": "KarmaZoo",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 149,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "合作",
+      "平台跳跃",
+      "派对"
+    ],
+    "comment": "靠互相帮助闯关的设计很暖，和陌生玩家也能轻松配合起来。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2986260",
+    "steamAppId": 2986260,
+    "title": "Dreamlike Love with Seira",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 148,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "视觉小说",
+      "恋爱",
+      "剧情"
+    ],
+    "comment": "恋爱故事用细腻日常铺陈，适合慢慢沉浸在角色关系里。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986260/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-322330",
+    "steamAppId": 322330,
+    "title": "Don't Starve Together",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 146,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "生存",
+      "沙盒",
+      "合作"
+    ],
+    "comment": "和朋友开荒的生存节奏很自由，准备不够时夜晚总能给人教训。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1056610",
+    "steamAppId": 1056610,
+    "title": "Heal",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 145,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "解谜",
+      "剧情",
+      "独立游戏"
+    ],
+    "comment": "用简洁的场景和谜题讲述情绪故事，流程短但余韵不错。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056610/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-743390",
+    "steamAppId": 743390,
+    "title": "DISTRAINT 2",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 143,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "心理恐怖",
+      "解谜",
+      "冒险"
+    ],
+    "comment": "短流程的心理恐怖冒险，手绘画面与叙事共同托住压抑感。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/743390/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-395170",
+    "steamAppId": 395170,
+    "title": "DISTRAINT: Deluxe Edition",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 142,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "心理恐怖",
+      "解谜",
+      "剧情"
+    ],
+    "comment": "用简洁的手绘场景营造压迫感，探索过程逐渐揭开故事真相。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/395170/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-282800",
+    "steamAppId": 282800,
+    "title": "100% Orange Juice",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 130,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "桌游",
+      "派对",
+      "策略"
+    ],
+    "comment": "骰子、卡牌和运气搅在一起，规则简单但友情很容易受考验。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282800/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-447530",
+    "steamAppId": 447530,
+    "title": "VA-11 Hall-A: Cyberpunk Bartender Action",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 113,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "视觉小说",
+      "赛博朋克",
+      "音乐"
+    ],
+    "comment": "在吧台听客人讲故事的节奏很舒服，赛博朋克日常写得细腻。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447530/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-365670",
+    "steamAppId": 365670,
+    "title": "Blender",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 110,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "创作工具",
+      "3D建模",
+      "工具"
+    ],
+    "comment": "这是3D创作工具，不是传统游戏；折腾建模时很有学习成就感。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/365670/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-553640",
+    "steamAppId": 553640,
+    "title": "ICEY",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 104,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "动作",
+      "平台跳跃",
+      "元叙事"
+    ],
+    "comment": "高速战斗爽快利落，旁白与玩家互动让流程多了一层趣味。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553640/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-942970",
+    "steamAppId": 942970,
+    "title": "Unheard - Voices of Crime",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 93,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "推理",
+      "悬疑",
+      "音频解谜"
+    ],
+    "comment": "戴上耳机从不同角色的对话里找线索，听觉推理设计很巧妙。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1483870",
+    "steamAppId": 1483870,
+    "title": "Draw & Guess",
+    "platform": "Steam · PC",
+    "hours": 2,
+    "steamPlaytimeMinutes": 91,
+    "status": "在玩",
+    "rating": 8.4,
+    "tags": [
+      "派对",
+      "绘画",
+      "社交"
+    ],
+    "comment": "画画和猜词的过程轻松欢乐，熟人局很容易笑成一团。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483870/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3444020",
+    "steamAppId": 3444020,
+    "title": "Demonic Mahjong",
+    "platform": "Steam · PC",
+    "hours": 1,
+    "steamPlaytimeMinutes": 83,
+    "status": "在玩",
+    "rating": 8.3,
+    "tags": [
+      "麻将",
+      "策略",
+      "奇幻"
+    ],
+    "comment": "麻将规则结合奇幻设定，牌局构筑带来一点策略新意。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3444020/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3167020",
+    "steamAppId": 3167020,
+    "title": "Escape From Duckov",
+    "platform": "Steam · PC",
+    "hours": 1,
+    "steamPlaytimeMinutes": 81,
+    "status": "在玩",
+    "rating": 8.3,
+    "tags": [
+      "搜打撤",
+      "生存",
+      "射击"
+    ],
+    "comment": "俯视角搜刮撤离的循环清晰，物资取舍让每次出门都有风险。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167020/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1172470",
+    "steamAppId": 1172470,
+    "title": "Apex Legends",
+    "platform": "Steam · PC",
+    "hours": 1,
+    "steamPlaytimeMinutes": 78,
+    "status": "在玩",
+    "rating": 8.3,
+    "tags": [
+      "FPS",
+      "大逃杀",
+      "英雄射击"
+    ],
+    "comment": "移动手感和英雄技能让交火很灵活，团队配合能快速改变局势。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1973710",
+    "steamAppId": 1973710,
+    "title": "ヘブンバーンズレッド",
+    "platform": "Steam · PC",
+    "hours": 1,
+    "steamPlaytimeMinutes": 72,
+    "status": "在玩",
+    "rating": 8.3,
+    "tags": [
+      "JRPG",
+      "剧情",
+      "回合制"
+    ],
+    "comment": "角色剧情与回合制战斗并行，音乐和情绪演出是最大亮点。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973710/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2076040",
+    "steamAppId": 2076040,
+    "title": "THE FINALS PLAYTEST",
+    "platform": "Steam · PC",
+    "hours": 1,
+    "steamPlaytimeMinutes": 34,
+    "status": "在玩",
+    "rating": 8.3,
+    "tags": [
+      "FPS",
+      "试玩版",
+      "多人对战"
+    ],
+    "comment": "可破坏场景让每场对抗都不太一样，团队目标比单纯击杀更重要。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076040/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1718570",
+    "steamAppId": 1718570,
+    "title": "ASTLIBRA ～生きた証～ Revision",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 26,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "动作RPG",
+      "冒险",
+      "剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1718570/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2622000",
+    "steamAppId": 2622000,
+    "title": "Astral Party ",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 7,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "桌游",
+      "派对",
+      "多人对战"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622000/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-993090",
+    "steamAppId": 993090,
+    "title": "Lossless Scaling",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 3,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "工具",
+      "游戏优化",
+      "实用软件"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/993090/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-250900",
+    "steamAppId": 250900,
+    "title": "The Binding of Isaac: Rebirth",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 1,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "Roguelike",
+      "动作",
+      "弹幕"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-5175310",
+    "steamAppId": 5175310,
+    "title": "Worst Class Ever",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 1,
+    "status": "在玩",
+    "rating": null,
+    "tags": [
+      "非对称对抗",
+      "派对",
+      "躲藏与推理"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-221040",
+    "steamAppId": 221040,
+    "title": "Resident Evil 6",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "动作",
+      "恐怖",
+      "合作"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-227300",
+    "steamAppId": 227300,
+    "title": "Euro Truck Simulator 2",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "模拟驾驶",
+      "卡车",
+      "开放世界"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-234270",
+    "steamAppId": 234270,
+    "title": "Ken Follett's The Pillars of the Earth",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "剧情",
+      "冒险",
+      "历史"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234270/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-282070",
+    "steamAppId": 282070,
+    "title": "This War of Mine",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "生存",
+      "策略",
+      "战争"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-286690",
+    "steamAppId": 286690,
+    "title": "Metro 2033 Redux",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "FPS",
+      "末日",
+      "剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-289130",
+    "steamAppId": 289130,
+    "title": "ENDLESS Legend™",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "4X策略",
+      "奇幻",
+      "回合制"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289130/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-305620",
+    "steamAppId": 305620,
+    "title": "The Long Dark",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "生存",
+      "探索",
+      "开放世界"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-337340",
+    "steamAppId": 337340,
+    "title": "Finding Paradise",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "剧情",
+      "冒险",
+      "催泪"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-391220",
+    "steamAppId": 391220,
+    "title": "Rise of the Tomb Raider",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "动作冒险",
+      "探索",
+      "单人剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391220/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-412020",
+    "steamAppId": 412020,
+    "title": "Metro Exodus",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "FPS",
+      "末日",
+      "生存"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-426690",
+    "steamAppId": 426690,
+    "title": "Narcissu 10th Anniversary Anthology Project",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "剧情",
+      "催泪"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/426690/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-501300",
+    "steamAppId": 501300,
+    "title": "What Remains of Edith Finch",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "剧情",
+      "探索",
+      "叙事冒险"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-583090",
+    "steamAppId": 583090,
+    "title": "SeaBed",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "百合",
+      "视觉小说",
+      "悬疑"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/583090/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-601150",
+    "steamAppId": 601150,
+    "title": "Devil May Cry 5",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "动作",
+      "砍杀",
+      "连招"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-613100",
+    "steamAppId": 613100,
+    "title": "House Flipper",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "模拟经营",
+      "装修",
+      "休闲"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-646570",
+    "steamAppId": 646570,
+    "title": "Slay the Spire",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "卡牌构筑",
+      "Roguelike",
+      "策略"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-683320",
+    "steamAppId": 683320,
+    "title": "GRIS",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "平台跳跃",
+      "艺术",
+      "剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-770720",
+    "steamAppId": 770720,
+    "title": "Hunt: Showdown 1896 (Test Server)",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "测试服",
+      "撤离射击",
+      "PvPvE"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/770720/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-881020",
+    "steamAppId": 881020,
+    "title": "Granblue Fantasy: Relink",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "动作RPG",
+      "合作",
+      "奇幻"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-897220",
+    "steamAppId": 897220,
+    "title": "Summer Pockets",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "恋爱",
+      "夏日"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897220/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1144200",
+    "steamAppId": 1144200,
+    "title": "Ready or Not",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "战术射击",
+      "合作",
+      "拟真"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1184370",
+    "steamAppId": 1184370,
+    "title": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "CRPG",
+      "奇幻",
+      "策略"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1388880",
+    "steamAppId": 1388880,
+    "title": "Doki Doki Literature Club Plus!",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "心理恐怖",
+      "元叙事"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388880/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1432100",
+    "steamAppId": 1432100,
+    "title": "The Bookwalker",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "剧情",
+      "冒险",
+      "解谜"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432100/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1449560",
+    "steamAppId": 1449560,
+    "title": "Metro Exodus Enhanced Edition",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "FPS",
+      "末日",
+      "剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449560/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1567800",
+    "steamAppId": 1567800,
+    "title": "星空列车与白的旅行",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "科幻",
+      "恋爱"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-1681430",
+    "steamAppId": 1681430,
+    "title": "RoboCop: Rogue City",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "FPS",
+      "科幻",
+      "动作"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2000950",
+    "steamAppId": 2000950,
+    "title": "Call of Duty®: Modern Warfare®",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "FPS",
+      "战争",
+      "单人剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2527500",
+    "steamAppId": 2527500,
+    "title": "MiSide",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "心理恐怖",
+      "剧情",
+      "冒险"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2614070",
+    "steamAppId": 2614070,
+    "title": "NUKITASHI 2",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "喜剧",
+      "剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2614070/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2704110",
+    "steamAppId": 2704110,
+    "title": "Aliya: Timelink",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "科幻",
+      "视觉小说",
+      "剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704110/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2850310",
+    "steamAppId": 2850310,
+    "title": "Kanon",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "恋爱",
+      "剧情"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850310/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-2983250",
+    "steamAppId": 2983250,
+    "title": "AIR",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "恋爱",
+      "奇幻"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983250/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3094010",
+    "steamAppId": 3094010,
+    "title": "HENPRI",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "喜剧",
+      "恋爱"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094010/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3240220",
+    "steamAppId": 3240220,
+    "title": "Grand Theft Auto V Enhanced",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "开放世界",
+      "动作",
+      "犯罪"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3418570",
+    "steamAppId": 3418570,
+    "title": "Summer Pockets REFLECTION BLUE",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "视觉小说",
+      "恋爱",
+      "夏日"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3418570/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3755860",
+    "steamAppId": 3755860,
+    "title": "BLACK SOULS",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "黑暗奇幻",
+      "RPG",
+      "高难度"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3755860/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
+  },
+  {
+    "id": "steam-3855540",
+    "steamAppId": 3855540,
+    "title": "BLACK SOULS II",
+    "platform": "Steam · PC",
+    "hours": 0,
+    "steamPlaytimeMinutes": 0,
+    "status": "搁置",
+    "rating": null,
+    "tags": [
+      "黑暗奇幻",
+      "RPG",
+      "高难度"
+    ],
+    "comment": "这款还没开坑，先收进库里；等实际体验后再回来补评分和短评。",
+    "accent": "linear-gradient(135deg,#334155,#8b5cf6)",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3855540/library_600x900.jpg",
+    "editorialDraft": true,
+    "featured": false
   }
 ]

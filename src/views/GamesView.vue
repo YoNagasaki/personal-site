@@ -1,4 +1,5 @@
 <script setup>
+import TrackLabel from '../components/TrackLabel.vue'
 import { computed, ref } from 'vue'
 import games from '../data/games.json'
 import MediaCard from '../components/MediaCard.vue'
@@ -37,10 +38,13 @@ function reset() {
 <template>
   <div class="games">
     <header class="wrap page-head">
-      <p class="eyebrow">GAMES</p>
+      <TrackLabel label="GAMES" />
       <h1>游戏记录</h1>
       <p class="lead">
         不算硬核玩家，但喜欢的游戏会反复玩。时长是平台估算的，不一定准。
+      </p>
+      <p class="editorial-note">
+        Steam 库新条目的评分、标签与短评是按时长和类型整理的初稿；0 小时条目与工具类暂不评分，之后可以按实际体验修改。
       </p>
     </header>
 
@@ -103,3 +107,13 @@ function reset() {
     </div>
   </div>
 </template>
+
+<style scoped>
+.editorial-note {
+  max-width: 68ch;
+  margin-top: 0.8rem;
+  color: var(--text-mute);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+</style>
