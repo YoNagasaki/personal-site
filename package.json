@@ -7,9 +7,14 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview --port 4173"
+    "preview": "vite preview --port 4173",
+    "sync:steam": "node scripts/sync-steam-games.mjs"
   },
   "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "ncmdump-js": "^0.0.3",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
     "vue": "^3.5.13",
     "vue-router": "^4.5.0"
   },

@@ -33,3 +33,5 @@ Thumbs.db
 
 # 部署时的本地覆盖配置
 deploy/*.local.*
+backend/*.sqlite3*
+backend/__pycache__/
