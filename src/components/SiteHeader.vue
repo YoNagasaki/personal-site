@@ -9,10 +9,11 @@ const route = useRoute()
 const open = ref(false)
 
 const links = [
-  { to: '/', label: '首页' },
+  { to: '/home', label: '首页' },
   { to: '/about', label: '关于我' },
   { to: '/anime', label: '追番' },
-  { to: '/games', label: '游戏' },
+  { to: '/games', label: '游戏库' },
+  { to: '/arcade', label: '游乐场' },
   { to: '/tools', label: '工具箱' },
   { to: '/stack', label: '技术栈' },
   { to: '/about-site', label: '关于本站' }
@@ -33,8 +34,8 @@ watch(
 <template>
   <header class="site-header">
     <div class="wrap header-inner">
-      <RouterLink to="/" class="brand" aria-label="返回首页">
-        <span class="brand-mark">{{ profile.name.slice(0, 1) }}</span>
+      <RouterLink to="/home" class="brand" aria-label="返回首页">
+        <img class="brand-mark" src="/images/brand-icon.jpg" alt="" aria-hidden="true" width="38" height="38" />
         <span class="brand-text">
           <strong>{{ profile.name }}</strong>
           <small>个人网站</small>
@@ -269,6 +270,139 @@ watch(
 
   .header-actions {
     margin-left: auto;
+  }
+}
+</style>
+
+<style scoped>
+/* Header visual refresh */
+.site-header {
+  top: 0;
+  padding-block: 0;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--bg);
+  background-image: none;
+  backdrop-filter: none;
+  box-shadow: 0 8px 24px rgba(10, 15, 40, 0.045);
+}
+
+.header-inner {
+  position: relative;
+  height: var(--header-h);
+  padding: 6px 10px 6px 12px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.brand {
+  gap: 11px;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 13px;
+  object-fit: cover;
+  background: linear-gradient(145deg, var(--accent), var(--accent-2) 72%, #f47b9a);
+  box-shadow: 0 10px 22px -10px color-mix(in srgb, var(--accent) 80%, transparent);
+}
+
+.brand-text strong {
+  font-size: 0.98rem;
+}
+
+.brand-text small {
+  letter-spacing: 0.12em;
+}
+
+.nav {
+  gap: 3px;
+  padding: 4px;
+  margin-left: auto;
+  border: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--surface-2) 74%, transparent);
+}
+
+.nav-link {
+  padding: 0.48rem 0.78rem;
+  border-radius: 11px;
+  font-size: 0.84rem;
+}
+
+.nav-link.is-active {
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: 0 5px 12px -8px rgba(46, 44, 102, 0.48);
+}
+
+.header-actions {
+  gap: 7px;
+  margin-left: 8px;
+}
+
+.icon-btn {
+  width: 38px;
+  height: 38px;
+  border-color: color-mix(in srgb, var(--accent) 14%, var(--border));
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  backdrop-filter: blur(12px);
+}
+
+.icon-btn:hover {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  background: var(--accent-soft);
+}
+
+@media (max-width: 940px) {
+  .header-inner {
+    padding-right: 8px;
+  }
+
+  .nav {
+    top: calc(var(--header-h) + 18px);
+    left: 0;
+    right: 0;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(20px);
+  }
+
+  .nav-link {
+    padding: 0.72rem 0.82rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    top: 0;
+  }
+
+  .header-inner {
+    width: calc(100% - 32px);
+    height: 60px;
+    padding-left: 9px;
+    border-radius: 18px;
+  }
+
+  .brand-mark {
+    width: 35px;
+    height: 35px;
+  }
+
+  .brand-text small {
+    display: none;
+  }
+
+  .nav {
+    top: 70px;
   }
 }
 </style>
