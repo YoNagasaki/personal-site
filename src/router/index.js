@@ -4,8 +4,15 @@ import profile from '../data/profile.json'
 const routes = [
   {
     path: '/',
+    name: 'portal',
+    component: () => import('../views/PortalView.vue'),
+    meta: { title: '欢迎' }
+  },
+  {
+    path: '/home',
     name: 'home',
-    component: () => import('../views/HomeView.vue')
+    component: () => import('../views/HomeView.vue'),
+    meta: { title: '首页' }
   },
   {
     path: '/about',
@@ -24,6 +31,12 @@ const routes = [
     name: 'games',
     component: () => import('../views/GamesView.vue'),
     meta: { title: '游戏' }
+  },
+  {
+    path: '/arcade',
+    name: 'arcade',
+    component: () => import('../views/ArcadeView.vue'),
+    meta: { title: '游乐场' }
   },
   {
     path: '/tools',
