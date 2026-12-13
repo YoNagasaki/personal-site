@@ -1,4 +1,5 @@
 <script setup>
+import TrackLabel from '../components/TrackLabel.vue'
 import { RouterLink } from 'vue-router'
 import profile from '../data/profile.json'
 import SectionHead from '../components/SectionHead.vue'
@@ -14,7 +15,7 @@ const facts = [
 <template>
   <div class="about">
     <header class="wrap page-head">
-      <p class="eyebrow">ABOUT ME</p>
+      <TrackLabel label="ABOUT ME" />
       <h1>关于我</h1>
       <p class="lead">{{ profile.slogan }}</p>
     </header>

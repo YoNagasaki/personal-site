@@ -1,10 +1,10 @@
 {
   "site": {
     "name": "VVuJ1u的个人网站",
-    "launchDate": "2026-11",
-    "stack": "Vue 3 · Vue Router · Vite · 原生 CSS",
-    "server": "腾讯云轻量应用服务器（1 个月试用）",
-    "os": "Ubuntu 24.04 LTS",
+    "launchDate": "2026-11-17",
+    "stack": "Vue 3 · Vue Router · Vite · 原生 CSS · Python · SQLite",
+    "server": "腾讯云轻量应用服务器（2 核 2 GB）",
+    "os": "Ubuntu Server 24.04 LTS 64 位",
     "webServer": "Nginx",
     "domain": "已购买，待备案",
     "repo": "https://github.com/YoNagasaki/personal-site",

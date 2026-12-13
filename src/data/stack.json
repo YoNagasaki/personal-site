@@ -68,10 +68,10 @@
       "desc": "把本地文件变成公网可访问的网站",
       "items": [
         {
-          "name": "Linux / Ubuntu",
+          "name": "Linux / Ubuntu Server 24.04 LTS",
           "level": "在用",
           "role": "云服务器的操作系统，用命令行完成配置",
-          "link": "https://ubuntu.com/"
+          "link": "https://documentation.ubuntu.com/server/"
         },
         {
           "name": "Nginx",
@@ -133,8 +133,8 @@
     },
     {
       "title": "给网站加一个后端",
-      "detail": "用 Node.js + SQLite 做留言板和访问统计",
-      "status": "计划中"
+      "detail": "用 Python + SQLite 汇总访问和工具使用次数",
+      "status": "进行中"
     },
     {
       "title": "学会 Docker",

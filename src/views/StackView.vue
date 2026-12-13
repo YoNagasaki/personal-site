@@ -1,4 +1,5 @@
 <script setup>
+import TrackLabel from '../components/TrackLabel.vue'
 import { RouterLink } from 'vue-router'
 import stack from '../data/stack.json'
 import SectionHead from '../components/SectionHead.vue'
@@ -14,7 +15,7 @@ const levelClass = {
 <template>
   <div class="stack">
     <header class="wrap page-head">
-      <p class="eyebrow">STACK</p>
+      <TrackLabel label="STACK" />
       <h1>技术栈</h1>
       <p class="lead">
         这里不是“听说过什么”的清单，而是这个网站真正用到的东西。每一项都写了我在哪用它，以及为什么选它。

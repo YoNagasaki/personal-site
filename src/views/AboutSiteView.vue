@@ -1,4 +1,5 @@
 <script setup>
+import TrackLabel from '../components/TrackLabel.vue'
 import { RouterLink } from 'vue-router'
 import site from '../data/site.json'
 import SectionHead from '../components/SectionHead.vue'
@@ -16,7 +17,7 @@ const info = [
 <template>
   <div class="about-site">
     <header class="wrap page-head">
-      <p class="eyebrow">BEHIND THE SITE</p>
+      <TrackLabel label="BEHIND THE SITE" />
       <h1>关于本站</h1>
       <p class="lead">
         这个页面把“作业要求”变成了可以看的东西：用了什么技术、怎么部署、改过哪些版本、提交过什么。
@@ -112,7 +113,7 @@ const info = [
             </p>
           </article>
         </div>
-        <RouterLink class="back-home" to="/">← 回到首页</RouterLink>
+        <RouterLink class="back-home" to="/home">← 回到首页</RouterLink>
       </section>
     </div>
   </div>
