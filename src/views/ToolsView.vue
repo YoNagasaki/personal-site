@@ -1,21 +1,34 @@
 <script setup>
+import { computed, ref } from 'vue'
+import TrackLabel from '../components/TrackLabel.vue'
 import { RouterLink } from 'vue-router'
 import { tools } from '../tools/registry'
+const query = ref('')
+const category = ref('全部')
+const categories = ['全部','日常','音视频','图片','文件','开发']
+const groups = { '日常': ['pomodoro','todo','unit','typing','draw'], '开发':['password','codec','json','timestamp'], '音视频':['ncm-to-mp3','video-audio','audio-format'], '图片':['image-compression','image-format','image-join','color-picker','qr-code'], '文件':['image-pdf','pdf-pages'] }
+const visible = computed(() => tools.filter(t => (category.value === '全部' || groups[category.value].includes(t.id)) &&
+  [t.name,t.desc,...t.tags].join(' ').toLowerCase().includes(query.value.trim().toLowerCase())))
 </script>
 
 <template>
   <div class="tools">
     <header class="wrap page-head">
-      <p class="eyebrow">TOOLKIT</p>
+      <TrackLabel label="TOOLKIT" />
       <h1>工具箱</h1>
       <p class="lead">
-        6 个用得到的小工具，全部在浏览器里运行。没有账号、没有后端，数据只保存在你自己的设备上。
+        {{ tools.length }} 个实用小工具，全部在浏览器里运行。无需注册，图片和输入内容不会上传。
       </p>
     </header>
 
     <div class="wrap">
+      <div class="browse">
+        <div class="seg"><button v-for="c in categories" :key="c" :aria-pressed="category===c" :class="{ 'is-active':category===c }" @click="category=c">{{ c }}</button></div>
+        <input class="input" type="search" v-model="query" placeholder="搜索工具…" aria-label="搜索工具" />
+      </div>
+      <p v-if="!visible.length" class="notice">该分类下未找到匹配的工具。</p>
       <ul class="tool-list">
-        <li v-for="tool in tools" :key="tool.id">
+        <li v-for="tool in visible" :key="tool.id">
           <RouterLink :to="`/tools/${tool.id}`" class="tool-card card card-hover">
             <span class="tool-icon-lg" :style="{ background: tool.accent }" aria-hidden="true">
               {{ tool.icon }}
@@ -34,13 +47,16 @@ import { tools } from '../tools/registry'
 
       <p class="notice">
         隐私说明：番茄钟的完成数、待办清单、主题偏好存在 localStorage；
-        密码生成器使用 <code>crypto.getRandomValues</code> 在本地生成，不会发送到任何服务器。
+        访问统计通过随机浏览器标识估算访客数，只汇总访问、工具操作和游戏启动次数。
       </p>
     </div>
   </div>
 </template>
 
 <style scoped>
+.browse { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; margin-bottom:20px; gap:12px; }
+.browse .input { max-width:340px; }
+.browse .seg { border-radius:20px; }
 .tool-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));

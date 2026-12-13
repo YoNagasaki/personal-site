@@ -1,11 +1,20 @@
 <script setup>
-import { computed, watchEffect } from 'vue'
+import { track } from '../composables/counters'
+import { computed, watch, watchEffect } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
 import { getTool } from '../tools/registry'
 import profile from '../data/profile.json'
 
 const route = useRoute()
 const tool = computed(() => getTool(route.params.id))
+
+let counted = false
+watch(tool, () => { counted = false })
+function countUse(event) {
+  if (counted || !tool.value || !event.target.closest('button, input, textarea, select, canvas, [download]')) return
+  counted = true
+  track('tool:' + tool.value.id)
+}
 
 watchEffect(() => {
   if (tool.value) {
@@ -28,10 +37,12 @@ watchEffect(() => {
           </div>
         </header>
 
-        <component :is="tool.component" />
+        <div @click.capture="countUse" @input.capture="countUse" @change.capture="countUse" @drop.capture="countUse">
+          <component :is="tool.component" :key="tool.id" />
+        </div>
 
         <p class="hint">
-          提示：这个工具完全在浏览器本地运行。清理浏览器数据会同时清掉本地保存的记录。
+          使用统计只记录工具编号和随机访客标识，不包含文件和输入内容。
         </p>
       </template>
 
