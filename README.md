@@ -2,7 +2,7 @@
 
 > 把学到的东西，做成看得见的样子。
 
-一个计算机专业新生的个人网站。纯静态单页应用，用 Vue 3 + Vite 构建，部署到云服务器由 Nginx 托管。没有后端、没有数据库，所有内容都在浏览器里运行。
+一个计算机专业新生的个人网站。Vue 3 + Vite 构建，Nginx 托管。工具在浏览器里运行，公开访问统计由 Python + SQLite 提供。详见 [Ubuntu Server 24.04 部署说明](deploy/Ubuntu.md)。
 
 ![首页截图](docs/assets/home-light.webp)
 
@@ -10,11 +10,12 @@
 
 | 页面 | 路径 | 内容 |
 | --- | --- | --- |
-| 首页 | `/` | 个人简介、数据概览、精选追番/游戏、工具入口 |
+| 首页 | `/home` | 个人简介、数据概览、精选追番/游戏、工具入口 |
 | 关于我 | `/about` | 自我介绍、技能条、学习时间线、联系方式 |
 | 追番 | `/anime` | 8 部示例番剧，支持状态筛选与关键词搜索 |
-| 游戏 | `/games` | 8 款示例游戏，支持状态筛选、搜索与总时长统计 |
-| 工具箱 | `/tools` | 6 个纯前端小工具 |
+| 游戏 | `/games` | Steam 游戏库及个人游戏记录，支持状态筛选、搜索与总时长统计 |
+| 游乐场 | `/arcade` | 节奏舞台和六款小游戏，成绩仅保存在当前浏览器 |
+| 工具箱 | `/tools` | 19 个前端工具，支持分类和搜索 |
 | 技术栈 | `/stack` | 这个网站真正用到的技术、用途与学习路线 |
 | 关于本站 | `/about-site` | 站点信息、更新日志、关键提交记录 |
 | 404 | 任意未知路径 | 兜底页面 |
@@ -29,6 +30,15 @@
 | 编解码工具 | `TextEncoder` / `btoa` / `encodeURIComponent` |
 | 单位换算 | 纯计算（含温度偏移量） |
 | 打字速度测试 | 输入事件、计时器、字符比对 |
+| 图片压缩 | Canvas、Blob |
+| 二维码生成器 | qrcode、Canvas |
+| 本地视频提取音频、音频格式转换 | Web Audio、Web Worker、MP3 / WAV |
+| 图片格式转换、图片拼接、图片取色 | ImageBitmap、Canvas |
+| PDF 合并拆分、图片转 PDF | pdf-lib |
+| JSON 格式化、时间戳转换、随机抽签与决定转盘 | JSON、Date、CSS |
+| NCM 转 MP3 | ncmdump-js、Web Worker、Web Audio、@breezystack/lamejs |
+
+`/tools/ncm-to-mp3` 在本地读取单个 NCM 文件（最大 100 MB）。内含 MP3 时直接导出，内含 FLAC 时由浏览器解码后转成 320 kbps MP3。仅处理有权转换的文件，不请求在线封面。
 
 ## 技术栈
 
@@ -44,10 +54,27 @@
 
 ```bash
 npm install
+python backend/stats.py  # 在另一终端运行，统计服务仅监听本机 8787
 npm run dev       # 开发服务器 http://localhost:5173
 npm run build     # 生产构建，输出到 dist/
 npm run preview   # 本地预览构建结果 http://localhost:4173
 ```
+
+### 导入 Steam 游戏库
+
+游戏库通过 Steam 官方 Web API 在本机一次性同步，不会把 API Key 写进网页代码或提交到 Git。请先确保 Steam 个人资料的「游戏详情」可见，然后把自己的 Web API Key 放入项目根目录的 `.env.local`：
+
+```dotenv
+STEAM_WEB_API_KEY=你的Steam_Web_API_Key
+```
+
+再运行：
+
+```bash
+npm run sync:steam
+```
+
+同步结果会合并到 `src/data/games.json`：已有关联 Steam App ID 的游戏保留个人短评、评分和状态，并更新 Steam 游玩时长；新游戏会以「Steam 库」状态加入。`.env.local` 已由 Git 忽略，切勿把 API Key 放进 `src/`、网页前端或提交记录。Steam 库设为私密时，接口不会返回游戏列表。
 
 国内网络下载依赖慢时，可以临时换镜像：
 
@@ -68,7 +95,7 @@ npm install --registry=https://registry.npmmirror.com
 │  ├─ composables/         # useTheme 主题切换
 │  ├─ data/                # JSON 内容数据（改内容只改这里）
 │  ├─ router/index.js      # 路由表与页面标题
-│  ├─ tools/               # 6 个工具组件 + 注册表
+│  ├─ tools/               # 工具组件 + 注册表
 │  ├─ views/               # 9 个页面组件
 │  ├─ App.vue
 │  └─ main.js
@@ -93,14 +120,9 @@ npm install --registry=https://registry.npmmirror.com
 
 ## 部署
 
-目标环境：腾讯云轻量应用服务器（Ubuntu 24.04）+ Nginx。
+目标环境为腾讯云轻量应用服务器（Ubuntu Server 24.04 LTS 64 位），使用 Nginx 托管前端，systemd 管理 Python 统计服务。
 
-```bash
-npm run build
-scp -r ./dist/* deploy@<服务器IP>:/var/www/personal-site/
-```
-
-完整步骤、Nginx 配置、域名与备案说明、排错清单见 [docs/06-部署文档.md](docs/06-部署文档.md)。
+首次上线或重装系统后，请按 [Ubuntu 部署指南](deploy/Ubuntu.md) 配置前端与统计服务。后续 `deploy/deploy.ps1` 只更新前端，数据库独立存放。
 
 ## 文档索引
 
