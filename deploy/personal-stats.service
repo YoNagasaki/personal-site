@@ -1,0 +1,17 @@
+[Unit]
+Description=Personal site counters
+After=network.target
+
+[Service]
+DynamicUser=yes
+StateDirectory=personal-stats
+WorkingDirectory=/opt/personal-stats
+Environment=STATS_DB=/var/lib/personal-stats/stats.sqlite3
+ExecStart=/opt/personal-stats/venv/bin/gunicorn --workers 1 --bind 127.0.0.1:8787 stats:app
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+MemoryMax=192M
+
+[Install]
+WantedBy=multi-user.target
