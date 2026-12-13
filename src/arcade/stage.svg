@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" fill="none">
+ <defs>
+  <linearGradient id="vinyl" x2="1" y2="1"><stop stop-color="#8472e9"/><stop offset=".4" stop-color="#25204f"/><stop offset=".7" stop-color="#141434"/><stop offset="1" stop-color="#54419f"/></linearGradient>
+  <linearGradient id="pink" x2="0.3" y2="1"><stop stop-color="#ffd2e4"/><stop offset=".45" stop-color="#ff88b3"/><stop offset="1" stop-color="#e25497"/></linearGradient>
+  <path id="star" d="M0-16 Q2-2 14 0 Q2 2 0 16 Q-2 2-14 0 Q-2-2 0-16"/>
+  <g id="ear" stroke="#201942" stroke-width="4"><rect x="-21" y="-38" width="44" height="84" rx="18" fill="url(#pink)"/><rect x="7" y="-43" width="22" height="97" rx="11" fill="#443872"/><path d="M16-33V39" stroke="#8275c0"/><path d="M-12-20v23" stroke="#ffdce8" stroke-linecap="round"/></g>
+ </defs>
+ <g stroke="#e4ceff" stroke-width="1.6" opacity=".5" transform="rotate(-19 305 134)"><ellipse cx="305" cy="134" rx="264" ry="75"/><ellipse cx="305" cy="134" rx="275" ry="90"/></g>
+ <g transform="translate(304 142) rotate(-14)">
+  <circle r="111" fill="url(#vinyl)" stroke="#171637" stroke-width="5"/>
+  <g stroke="#af97ff" opacity=".42"><circle r="102"/><circle r="97"/><circle r="90"/><circle r="86"/><circle r="78"/><circle r="74"/><circle r="62"/><circle r="58"/></g>
+  <path d="M0 0L-81-71Q-62-93-35-102L0 0L81 71Q62 93 35 102Z" fill="#ddd5ff" opacity=".16"/>
+  <circle r="48" fill="url(#pink)" stroke="#ffdbdc" stroke-width="3"/><circle r="37" stroke="#bc4889"/><circle r="10" fill="#252049" stroke="#fff" stroke-width="3"/>
+  <path d="M-124 8V-10a124 124 0 0 1 248 0V8" stroke="#221943" stroke-width="25"/>
+  <path d="M-124 8V-10a124 124 0 0 1 248 0V8" stroke="url(#pink)" stroke-width="16"/>
+  <path d="M-115-61A126 126 0 0 1 13-136" stroke="#ffe6ea" stroke-width="5" stroke-linecap="round"/>
+  <use href="#ear" transform="translate(-126 18) rotate(-9)"/><use href="#ear" transform="translate(126 18) scale(-1 1) rotate(-9)"/>
+  <path d="M-137 57c-10 90 117 26 101 114" stroke="#241e49" stroke-width="7"/>
+ </g>
+ <g fill="#ffdd80"><use href="#star" x="135" y="57"/><use href="#star" x="478" y="175"/><use href="#star" x="108" y="211"/></g>
+ <g fill="white"><use href="#star" x="188" y="100"/><use href="#star" x="422" y="213"/><use href="#star" x="518" y="76"/></g>
+ <g fill="#9ff6f4" transform="translate(83 120) rotate(14)"><path d="M0 0v-40l36-10v40h-6v-27L6-30V0Z"/><ellipse cx="-4" rx="10" ry="8"/><ellipse cx="26" cy="-10" rx="10" ry="8"/></g>
+ <g fill="#ffb1cd" transform="translate(464 65) rotate(16)"><path d="M0 0v-40l24 9v10L6-28V0Z"/><ellipse cx="-4" rx="11" ry="8"/></g>
+</svg>
