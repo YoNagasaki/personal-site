@@ -1,128 +1,109 @@
-# VVuJ1u的个人网站
+# VVuJ1u 的个人网站
 
-> 把学到的东西，做成看得见的样子。
+我在这里记录追过的番剧、玩过的游戏和学习经历，也做了一些打开浏览器就能用的工具和小游戏。
 
-一个计算机专业新生的个人网站。Vue 3 + Vite 构建，Nginx 托管。工具在浏览器里运行，公开访问统计由 Python + SQLite 提供。详见 [Ubuntu Server 24.04 部署说明](deploy/Ubuntu.md)。
+**185 部番剧 · 134 款游戏记录 · 19 个工具 · 7 款小游戏**
 
-![首页截图](docs/assets/home-light.webp)
+[本地运行](#本地运行) · [部署指南](deploy/Ubuntu.md) · [开发历程](docs/11-项目开发历程与功能总结.md)
 
-## 功能
+![VVuJ1u 网站入口页，右下角为悬浮音乐播放器](docs/assets/portal.webp)
 
-| 页面 | 路径 | 内容 |
+## 逛逛网站
+
+从 `/` 进入个人主页。站点支持浅色和深色主题，并为手机调整了导航和卡片布局。右下角的播放器可以切歌、拖动进度、切换循环模式，浏览不同页面时音乐会继续播放。
+
+| 页面 | 路径 | 可以做什么 |
 | --- | --- | --- |
-| 首页 | `/home` | 个人简介、数据概览、精选追番/游戏、工具入口 |
-| 关于我 | `/about` | 自我介绍、技能条、学习时间线、联系方式 |
-| 追番 | `/anime` | 8 部示例番剧，支持状态筛选与关键词搜索 |
-| 游戏 | `/games` | Steam 游戏库及个人游戏记录，支持状态筛选、搜索与总时长统计 |
-| 游乐场 | `/arcade` | 节奏舞台和六款小游戏，成绩仅保存在当前浏览器 |
-| 工具箱 | `/tools` | 19 个前端工具，支持分类和搜索 |
-| 技术栈 | `/stack` | 这个网站真正用到的技术、用途与学习路线 |
-| 关于本站 | `/about-site` | 站点信息、更新日志、关键提交记录 |
-| 404 | 任意未知路径 | 兜底页面 |
+| 首页 | `/home` | 查看精选番剧、最近在玩的游戏、常用工具和访问统计 |
+| 关于我 | `/about` | 浏览个人简介、技能、学习时间线和联系方式 |
+| 追番 | `/anime` | 按状态和关键词筛选番剧，每页最多 24 部，点击封面查看详情 |
+| 游戏库 | `/games` | 搜索 Steam 游戏，查看游玩时长、状态、评分和短评 |
+| 游乐场 | `/arcade` | 直接开一局小游戏，成绩保存在当前浏览器 |
+| 工具箱 | `/tools` | 按分类或关键词查找工具，每个工具都有独立的 `/tools/:id` 地址 |
+| 技术栈 | `/stack` | 查看项目所用技术和学习路线 |
+| 关于本站 | `/about-site` | 查看站点信息、更新日志和关键提交 |
+
+### 游乐场
+
+**节奏舞台**支持键盘 `D`、`F`、`J`、`K` 和触屏操作，开局时会暂停背景音乐。其余六款是合成星球、扫雷、天空之塔、反应挑战、五子棋和记忆翻牌。无需注册，成绩不跨设备同步。
 
 ### 工具箱
 
-| 工具 | 用到的浏览器能力 |
+| 分类 | 工具 |
 | --- | --- |
-| 番茄钟 | `setInterval`、`localStorage`、Web Audio |
-| 待办清单 | `localStorage`、列表增删改查 |
-| 密码生成器 | `crypto.getRandomValues`、剪贴板 API |
-| 编解码工具 | `TextEncoder` / `btoa` / `encodeURIComponent` |
-| 单位换算 | 纯计算（含温度偏移量） |
-| 打字速度测试 | 输入事件、计时器、字符比对 |
-| 图片压缩 | Canvas、Blob |
-| 二维码生成器 | qrcode、Canvas |
-| 本地视频提取音频、音频格式转换 | Web Audio、Web Worker、MP3 / WAV |
-| 图片格式转换、图片拼接、图片取色 | ImageBitmap、Canvas |
-| PDF 合并拆分、图片转 PDF | pdf-lib |
-| JSON 格式化、时间戳转换、随机抽签与决定转盘 | JSON、Date、CSS |
-| NCM 转 MP3 | ncmdump-js、Web Worker、Web Audio、@breezystack/lamejs |
+| 日常 | 番茄钟、待办清单、单位换算、打字速度测试、随机抽签与决定转盘 |
+| 音视频 | NCM 转 MP3、视频提取音频、音频格式转换 |
+| 图片 | 图片压缩、图片格式转换、图片拼接、图片取色器、二维码生成器 |
+| 文件 | 图片转 PDF、PDF 合并拆分 |
+| 开发 | 密码生成器、编解码工具、JSON 格式化、时间戳转换 |
 
-`/tools/ncm-to-mp3` 在本地读取单个 NCM 文件（最大 100 MB）。内含 MP3 时直接导出，内含 FLAC 时由浏览器解码后转成 320 kbps MP3。仅处理有权转换的文件，不请求在线封面。
+文件在浏览器内处理，不上传到统计服务。视频提取音频使用**本地文件**，不解析视频分享链接。视频提取和音频转换限制为 100 MB、10 分钟，支持的格式取决于浏览器的解码能力。
 
-## 技术栈
+`/tools/ncm-to-mp3` 一次处理一个不超过 100 MB 的 NCM 文件。原音轨为 MP3 时直接导出，为 FLAC 时转为 320 kbps MP3。请仅处理有权转换的文件。
 
-- **Vue 3**（组合式 API）+ **Vue Router 4**（history 模式）
-- **Vite 7** 构建，产物为纯静态文件
-- **原生 CSS**：CSS 变量、Grid/Flex、深浅色主题，无 UI 组件库
-- **Nginx** 托管 `dist/`，`try_files` 支持 SPA 刷新
-- **Git** 管理版本，GitHub 托管远程仓库
+### 访问统计
+
+首页左侧可以切换今日、近 7 天、近 30 天和全部时间，查看访问量、访客数和最近 5 分钟在线人数。展开卡片可查看最常用的三个工具和最常玩的三款游戏。页脚显示累计访问量、访客数、在线人数和运行天数。
+
+访客数按浏览器随机标识去重，不等同于实际人数。统计数据库保存标识的散列值，不记录完整 IP、工具输入内容或用户文件。
 
 ## 本地运行
 
-要求 Node.js >= 20.19（Vite 7 的最低要求）。
+前端使用 Vue 3、Vue Router 4、Vite 7 和原生 CSS。准备 Node.js 20.19+（20.x）或 22.12 及以上版本，使用 npm 安装锁定的依赖。
 
 ```bash
-npm install
-python backend/stats.py  # 在另一终端运行，统计服务仅监听本机 8787
-npm run dev       # 开发服务器 http://localhost:5173
-npm run build     # 生产构建，输出到 dist/
-npm run preview   # 本地预览构建结果 http://localhost:4173
+git clone https://github.com/YoNagasaki/personal-site.git
+cd personal-site
+npm ci
+npm run dev
 ```
 
-### 导入 Steam 游戏库
+打开 [本地入口页](http://localhost:5173/)。浏览页面、使用工具和游玩小游戏不需要配置 Steam API Key。
 
-游戏库通过 Steam 官方 Web API 在本机一次性同步，不会把 API Key 写进网页代码或提交到 Git。请先确保 Steam 个人资料的「游戏详情」可见，然后把自己的 Web API Key 放入项目根目录的 `.env.local`：
+**启用访问统计**：在项目根目录另开一个终端，使用 Python 3 运行以下命令。开发服务器会将 `POST /api/stats` 转发到 `127.0.0.1:8787`。不启动此服务时，页面无法取得真实统计数据。
+
+```bash
+python backend/stats.py
+```
+
+**配置音乐**：仓库不包含歌单的 MP3 文件。要启用播放，请在 `public/audio/` 放入有权使用的音频，文件名与 [MiniPlayer.vue](src/components/MiniPlayer.vue) 中的歌曲 `id` 对应，例如 `natsugasumi.mp3`。替换曲目时一并更新歌名、歌手和 `public/images/` 中的封面。
+
+### 测试与构建
+
+```bash
+python -m unittest discover -s backend
+npm run build
+npm run preview
+```
+
+`npm run build` 生成 `dist/`，`npm run preview` 用于本地预览构建结果。完整部署时还需要单独运行统计服务。
+
+## 更新内容
+
+| 要修改的内容 | 文件或目录 |
+| --- | --- |
+| 个人资料、技能、学习时间线 | [profile.json](src/data/profile.json) |
+| 追番列表 | [anime-catalog.js](src/data/anime-catalog.js) 合并个人记录、B 站追番和推荐数据 |
+| 游戏库 | [games.json](src/data/games.json) |
+| 工具与小游戏 | [工具注册表](src/tools/registry.js)、[工具分类](src/views/ToolsView.vue)、[游乐场](src/arcade/) |
+| 技术栈与站点信息 | [stack.json](src/data/stack.json)、[site.json](src/data/site.json) |
+| 路由和全局样式 | [路由表](src/router/index.js)、[main.css](src/assets/main.css) |
+
+### 手动同步 Steam 游戏库
+
+页面默认读取仓库内的游戏数据。要同步自己的游戏库，请先在 [同步脚本](scripts/sync-steam-games.mjs) 中将 `steamId` 改为自己的 Steam ID，并确保游戏详情对接口可见。在项目根目录创建 `.env.local`：
 
 ```dotenv
 STEAM_WEB_API_KEY=你的Steam_Web_API_Key
 ```
 
-再运行：
-
-```bash
-npm run sync:steam
-```
-
-同步结果会合并到 `src/data/games.json`：已有关联 Steam App ID 的游戏保留个人短评、评分和状态，并更新 Steam 游玩时长；新游戏会以「Steam 库」状态加入。`.env.local` 已由 Git 忽略，切勿把 API Key 放进 `src/`、网页前端或提交记录。Steam 库设为私密时，接口不会返回游戏列表。
-
-国内网络下载依赖慢时，可以临时换镜像：
-
-```bash
-npm install --registry=https://registry.npmmirror.com
-```
-
-## 目录结构
-
-```text
-.
-├─ public/                 # 静态资源（favicon、头像、封面）
-│  └─ covers/              # 追番/游戏封面，已压缩到 460px 宽
-├─ scripts/                # 一次性脚本：抓取封面、压缩图片
-├─ src/
-│  ├─ assets/main.css      # 设计变量与全局样式
-│  ├─ components/          # 页头、页脚、区块标题、媒体卡片
-│  ├─ composables/         # useTheme 主题切换
-│  ├─ data/                # JSON 内容数据（改内容只改这里）
-│  ├─ router/index.js      # 路由表与页面标题
-│  ├─ tools/               # 工具组件 + 注册表
-│  ├─ views/               # 9 个页面组件
-│  ├─ App.vue
-│  └─ main.js
-├─ deploy/                 # Nginx 配置与部署脚本
-├─ docs/                   # 全部项目文档（Markdown）
-├─ index.html
-└─ vite.config.js
-```
-
-## 替换成你自己的内容
-
-| 文件 | 改什么 |
-| --- | --- |
-| `src/data/profile.json` | 姓名、专业、简介、技能、时间线、联系方式；把 `isSample` 改成 `false`，页脚的示例提示会消失 |
-| `src/data/anime.json` | 番剧名称、年份、状态、评分、短评、标签、封面路径 |
-| `src/data/games.json` | 游戏名称、平台、时长、状态、评分、短评、封面路径 |
-| `src/data/stack.json` | 技术栈分组、熟练度、用途、学习路线 |
-| `src/data/site.json` | 站点信息、更新日志、提交记录 |
-| `public/covers/` | 替换封面图，保持 JSON 里的文件名一致 |
-| `public/avatar.png` | 换成自己的头像（建议 1:1 正方形） |
-| `index.html` | 网页标题、描述、作者 |
+运行 `npm run sync:steam` 后，检查 `git diff -- src/data/games.json`，确认游玩时长、评分和短评符合预期再提交。不要把密钥写入前端代码或提交到仓库。
 
 ## 部署
 
-目标环境为腾讯云轻量应用服务器（Ubuntu Server 24.04 LTS 64 位），使用 Nginx 托管前端，systemd 管理 Python 统计服务。
+线上环境使用腾讯云轻量应用服务器和 Ubuntu Server 24.04 LTS。Nginx 托管 `dist/`，通过 `try_files` 让直接访问或刷新子路由时仍能加载应用。统计接口由 Nginx 转发给 Gunicorn 运行的 [Python 服务](backend/stats.py)，使用 SQLite 存储数据，由 systemd 管理进程。
 
-首次上线或重装系统后，请按 [Ubuntu 部署指南](deploy/Ubuntu.md) 配置前端与统计服务。后续 `deploy/deploy.ps1` 只更新前端，数据库独立存放。
+首次部署参考 [Ubuntu 部署指南](deploy/Ubuntu.md)。后续可用 [deploy.ps1](deploy/deploy.ps1) 更新前端。推送到 GitHub 不会自动更新服务器上的网站。
 
 ## 文档索引
 
@@ -138,26 +119,8 @@ npm install --registry=https://registry.npmmirror.com
 | [08-AI使用说明](docs/08-AI使用说明.md) | AI 参与方式与人工验证 |
 | [09-项目总结](docs/09-项目总结.md) | 完成度、收获、不足与后续计划 |
 | [10-演示脚本](docs/10-演示脚本.md) | 现场演示流程、话术与应急预案 |
+| [11-项目开发历程与功能总结](docs/11-项目开发历程与功能总结.md) | 页面改版、内容导入、工具与小游戏、统计服务和上线记录 |
 
-## Git 与版本
+## 素材说明
 
-提交信息采用 `<type>(<scope>): <说明>` 格式，一个功能一次提交。
-
-| 版本 | 内容 |
-| --- | --- |
-| v0.1.0 | 项目骨架与全局布局 |
-| v0.2.0 | 内容页面完成 |
-| v0.3.0 | 工具箱完成 |
-| v1.0.0 | 文档、部署准备与最终验收 |
-
-截至本地开发完成，共 22 次提交（其中 14 次功能开发、8 次文档与部署），完整记录见 [docs/05-Git版本管理记录.md](docs/05-Git版本管理记录.md)。
-
-## 说明
-
-- 站内姓名、学校、邮箱、追番与游戏均为**示例数据**，替换后请把 `profile.json` 里的 `isSample` 改为 `false`。
-- 页面与组件在 AI 辅助下完成，使用方式与人工修改记录在 [docs/08-AI使用说明.md](docs/08-AI使用说明.md)。
-- 追番/游戏封面来自公开的作品封面图，仅用于个人学习与课程演示，版权归原作者及发行方所有。
-
-## License
-
-MIT
+背景壁纸、头像、番剧和游戏封面等素材用于个人学习与课程演示，版权归各自权利人所有。复用或公开发布前请确认授权。
