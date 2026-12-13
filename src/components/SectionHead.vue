@@ -1,4 +1,6 @@
 <script setup>
+import TrackLabel from './TrackLabel.vue'
+
 defineProps({
   eyebrow: { type: String, default: '' },
   title: { type: String, required: true },
@@ -9,7 +11,7 @@ defineProps({
 <template>
   <div class="section-head">
     <div>
-      <p v-if="eyebrow" class="eyebrow">{{ eyebrow }}</p>
+      <TrackLabel v-if="eyebrow" :label="eyebrow" />
       <h2>{{ title }}</h2>
       <p v-if="desc" class="desc">{{ desc }}</p>
     </div>

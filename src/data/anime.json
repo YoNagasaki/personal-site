@@ -9,7 +9,8 @@
     "tags": ["奇幻", "治愈", "旅行"],
     "comment": "用精灵漫长的寿命去度量人类短暂的一生。辛美尔出场不多，却好像一直都在。",
     "accent": "linear-gradient(135deg,#6d8bf5,#a78bfa)",
-    "cover": "/covers/anime-frieren.jpg"
+    "cover": "/covers/anime-frieren.jpg",
+    "detailUrl": "https://next.xifanacg.com/anime/26"
   },
   {
     "id": "aot",
@@ -21,7 +22,8 @@
     "tags": ["剧情", "热血", "战争"],
     "comment": "追了整整一季的“自由”，最后发现最难的是承认自己也可能成为加害者。",
     "accent": "linear-gradient(135deg,#4b5563,#b91c1c)",
-    "cover": "/covers/anime-aot.jpg"
+    "cover": "/covers/anime-aot.jpg",
+    "detailUrl": "https://next.xifanacg.com/anime/1545"
   },
   {
     "id": "bocchi",
@@ -33,7 +35,8 @@
     "tags": ["音乐", "日常", "喜剧"],
     "comment": "社恐星人看得很共情。演出作画太顶了，看完立刻去买了把吉他（然后吃灰）。",
     "accent": "linear-gradient(135deg,#f472b6,#fb923c)",
-    "cover": "/covers/anime-bocchi.jpg"
+    "cover": "/covers/anime-bocchi.jpg",
+    "detailUrl": "https://next.xifanacg.com/anime/785"
   },
   {
     "id": "oshinoko",
@@ -45,7 +48,8 @@
     "tags": ["悬疑", "偶像", "复仇"],
     "comment": "第一集的信息量像一记闷棍。后面节奏慢下来，但每集结尾都让人想点下一集。",
     "accent": "linear-gradient(135deg,#f43f5e,#8b5cf6)",
-    "cover": "/covers/anime-oshinoko.jpg"
+    "cover": "/covers/anime-oshinoko.jpg",
+    "detailUrl": "https://next.xifanacg.com/anime/588"
   },
   {
     "id": "cyberpunk",
@@ -57,7 +61,8 @@
     "tags": ["科幻", "致郁", "动作"],
     "comment": "十集讲完一个注定悲剧的故事。看完那晚单曲循环《I Really Want to Stay at Your House》。",
     "accent": "linear-gradient(135deg,#06b6d4,#a21caf)",
-    "cover": "/covers/anime-cyberpunk.jpg"
+    "cover": "/covers/anime-cyberpunk.jpg",
+    "detailUrl": "https://next.xifanacg.com/anime/380"
   },
   {
     "id": "dungeon",
@@ -69,7 +74,8 @@
     "tags": ["奇幻", "美食", "冒险"],
     "comment": "把“今天吃什么”拍成了冒险主线，设定严谨到好笑。看饿了是真的。",
     "accent": "linear-gradient(135deg,#f59e0b,#84cc16)",
-    "cover": "/covers/anime-dungeon.jpg"
+    "cover": "/covers/anime-dungeon.jpg",
+    "detailUrl": "https://next.xifanacg.com/anime/16"
   },
   {
     "id": "haikyuu",
@@ -81,7 +87,8 @@
     "tags": ["运动", "热血", "校园"],
     "comment": "被同学安利了半年，先把 TV 版补起来。据说看完会想去打球。",
     "accent": "linear-gradient(135deg,#f97316,#facc15)",
-    "cover": "/covers/anime-haikyuu.jpg"
+    "cover": "/covers/anime-haikyuu.jpg",
+    "detailUrl": "https://next.xifanacg.com/anime/1325"
   },
   {
     "id": "summertime",
@@ -93,6 +100,7 @@
     "tags": ["悬疑", "轮回", "惊悚"],
     "comment": "轮回系作品里的优等生，伏笔收得很干净。就是夏天看会有点后背发凉。",
     "accent": "linear-gradient(135deg,#0ea5e9,#22d3ee)",
-    "cover": "/covers/anime-summertime.jpg"
+    "cover": "/covers/anime-summertime.jpg",
+    "detailUrl": "https://next.xifanacg.com/anime/1215"
   }
 ]
