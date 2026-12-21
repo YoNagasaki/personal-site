@@ -43,7 +43,7 @@ function moveBackdrop(event) {
       <div class="portal-avatar-frame">
         <img src="/avatar.png" :alt="`${profile.name}的头像`" width="400" height="400" />
       </div>
-      <p class="portal-eyebrow"><span></span> 欢迎来到我的小小世界</p>
+      <p class="portal-eyebrow"><span></span> 欢迎来到我的小小世界 2026316010020</p>
       <h1 id="portal-title">你好，我是 <span>{{ profile.name }}</span></h1>
       <p class="portal-role">{{ profile.grade }} · {{ profile.major }}</p>
       <p class="portal-slogan" lang="ja">
